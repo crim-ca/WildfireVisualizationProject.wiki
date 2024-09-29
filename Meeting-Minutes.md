@@ -55,5 +55,5 @@
    - Upload issues with user stories, Story Points, Priority, and Risk details.
 - Team Members:
    - Complete documentation for issues assigned using the provided format.
-   - Focus on closing issues for Milestone 1 by the end of the day.
+   - Focus on closing [issues](https://github.com/XavierGuertin/WildfireVisualizationProject/issues) for Milestone 1 by the end of the day.
    - Collaborate on completing Peter's Setup Document (covering Legal and Ethical issues, Personas, Economic Risks, and Diversity Statement).
