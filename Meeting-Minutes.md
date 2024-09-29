@@ -51,7 +51,7 @@
 ## Action items: 
 - Louis Villemure:
    - Create a format template for issue documentation to ensure consistency.
-- Samuel Wong (ScrumMaster):
+- Samuel Wong (ScrumMaster) (Maybe others too): 
    - Upload issues with user stories, Story Points, Priority, and Risk details.
 - Team Members:
    - Complete documentation for issues assigned using the provided format.
