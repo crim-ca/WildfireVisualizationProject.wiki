@@ -40,13 +40,13 @@
    - Louis will create an issue format template for consistency.
    - Finish elements of [Peter's Setup Document](https://docs.google.com/document/d/1WJWT9FgzDdGfTkwg4IEHkhPaIbT--9aDBO27k6xzBvo/edit) covering Legal and Ethical issues, Personas, Economic, Risk, Diversity statement, etc.
 10. **Milestone 1**:
-  - Close Issues for [Milestone 1](https://github.com/XavierGuertin/WildfireVisualizationProject/milestone/1) Today.
+    - Close Issues for [Milestone 1](https://github.com/XavierGuertin/WildfireVisualizationProject/milestone/1) Today.
 11. **Tech Stack**:
-  - Agreed on the overall tech stack.
-  - Uncertainty around database decisions: 
-     - Do we need to implement a cache? 
-     - Should we connect to external databases to complete datasets?
-  - Need stakeholder input to finalize the database approach
+    - Agreed on the overall tech stack.
+    - Uncertainty around database decisions: 
+       - Do we need to implement a cache? 
+       - Should we connect to external databases to complete datasets?
+    - Need stakeholder input to finalize the database approach
 
 ## Action items: 
 - Louis Villemure:
