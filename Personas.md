@@ -1,4 +1,6 @@
-# Table of Contents
+## Personas
+
+### Table of Contents
 - [Persona 1: Sarah Thompson](#persona-1-sarah-thompson)
 - [Persona 2: Mark Rivers](#persona-2-mark-rivers)
 - [Persona 3: David Wong](#persona-3-david-wong)
@@ -10,8 +12,6 @@
 [Further Refinement and Stakeholder Discussions](#further-refinement-and-stakeholder-discussions)
 
 ---
-
-## Personas
 
 ### Persona 1: Sarah Thompson
 #### 1. Role
