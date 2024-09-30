@@ -1,5 +1,3 @@
-## Personas
-
 ### Table of Contents
 - [Persona 1: Sarah Thompson](#persona-1-sarah-thompson)
 - [Persona 2: Mark Rivers](#persona-2-mark-rivers)
