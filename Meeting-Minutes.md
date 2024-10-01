@@ -6,7 +6,7 @@
 - Kade Keating
 - Louis Villemure
 - Liam Deglais
-- Phil Difratelo
+- Philip Frattolillo
 - Samuel Wong
 - Xavier Guertin
 ### Absent:
