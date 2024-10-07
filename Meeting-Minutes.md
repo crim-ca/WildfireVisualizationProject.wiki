@@ -1,11 +1,12 @@
 # Meeting Minutes Table of Contents
 
-- [Meeting #1: September 29th - 10:00 AM](#meeting-1-september-29th---1000am)
+- [Meeting #1: September 29th - 10:00 AM](#meeting-1-september-29th---1000-am)
 - [Meeting #2: October 6th - 10:12 AM](#meeting-2-october-6th---1012-am)
+- [Meeting #3 - With Stakeholder: October 7th - 12:00 PM](#meeting-3---with-stakeholder-october-7th---1200-pm)
 
 ---
 
-# Meeting #1: September 29th. - 10:00AM
+# Meeting #1: September 29th. - 10:00 AM
 ### Attendance:
 - Yasmine Hilout
 - Ali Fethanat
@@ -135,3 +136,94 @@
 - Yasmine: Ask CRIM about specific documentation requirements and clarify exactly who our users are and their goals during the upcoming meeting.
 - Go to meeting with Stakeholder: 
     - Scheduled: Monday 7th October, 2024.
+
+---
+
+# Meeting #3 - With Stakeholder: October 7th - 12:00 PM
+### Attendance:
+- Yasmine Hilout
+- Ali Fethanat
+- Gabriel Dubois
+- Kade Keating
+- Louis Villemure
+- Liam Deglais
+- Philip Frattolillo
+- Samuel Wong
+- Xavier Guertin
+- Justin Cheng
+- Thibault Languillat (Stakeholder)
+
+**Absent:**
+- 
+
+**Note taker:** Yasmine Hilout
+
+### Notes:
+1. **UI and Interface**:
+    - The stakeholder still needs to provide the UI and interface.
+
+2. **Datasets**:
+    - **Question:** How will we access the datasets?
+       - For past data: No API, we pull the datasets directly from them.
+       - For live data: We may be able to use live information (specifics unclear).
+    - The stakeholder will also provide the link to the dataset list they would like to visualize.
+
+3. **Caching Mechanism**:
+    - **Question:** How should the JSON data be renewed? Is there a specific criterion for data expiration?  
+    - **Answer:** The datasets will represent past events, so no updates to the data will be required. However, if you want to re-request the download, that is possible.
+    - **Note:** The stakeholder mentioned that the pipeline to process the data might change, but not the data itself.
+
+4. **Documentation Requirements**:
+    - **Question:** What type of documentation does the stakeholder want?  
+    - **Answer:** Documentation should include architecture and class diagrams, along with in-code documentation.
+
+5. **Application Modes**:
+    - **PAST EVENTS Mode:**
+       - OGC API will be used for past events.
+       - **Question:** Who will create the dataset list?  
+       - **Answer:** The stakeholder and several others will create the list of datasets.
+       - This is the endpoint from where we download the data (OGC description).
+       - **Question:** Will there be updates to this data?  
+       - **Answer:** The data itself won’t change, but the data processing pipeline might.
+  
+    - **SIMULATION Mode:**
+       - **Question:** What data will be used for the simulation?  
+       - **Answer:** Still uncertain about the data for simulation. He doesn't think it will be live, as live systems are slow to update. (For later…)
+
+6. **Dataset Delivery**:
+    - **Goal:** The data will be cached on the local machine for the user.
+    - **First-time Data Access:** A JSON file will be provided with links to the datasets. The user will select what they want to view, and from there, the data will be displayed.
+
+7. **Personas**:
+    - **Question:** Who are the primary users?  
+    - **Answer:** The main personas will be researchers and data scientists who want to test and visualize algorithms, particularly for wildfire prediction.
+
+8. **Biweekly Meetings**:
+    - **Plan:** Regular biweekly meetings will be scheduled going forward.
+
+9. **Dataset and UI Delivery**:
+    - **Question:** When can we expect the dataset sample and UI?  
+    - **Answer:**
+       - A dataset will be provided in 2 weeks, but we might have a sample earlier than that.
+       - The UI requirements will be delivered by Friday.
+
+10. **Architecture Design**:
+    - **Before Implementation:** The stakeholder wants us to provide a round of architecture design for review before we begin implementation.
+
+11. **User Stories Approval**:
+    - **After Drafting User Stories:** We notified the stakeholder that we need to send the user stories to him for approval.
+
+12. **Application Deployment**:
+    - **Question:** How will the app be deployed? Should it require an executable?  
+    - **Answer:**
+       - The app should be hosted but also work locally. The target users are basic users, software developers, and data scientists.
+       - We can create a script to start the app.
+       - Docker is also acceptable for deployment.
+
+13. **Next Steps**:
+     - **Next Meeting:** We will get back to the stakeholder at the next biweekly meeting.
+
+### Action Items:
+- Provide the stakeholder with our availabilities for biweekly meetings.
+- Yasmine: update personas.
+- Add Thibeault to our Github
