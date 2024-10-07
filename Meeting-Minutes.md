@@ -3,6 +3,7 @@
 - [Meeting #1: September 29th - 10:00 AM](#meeting-1-september-29th---1000-am)
 - [Meeting #2: October 6th - 10:12 AM](#meeting-2-october-6th---1012-am)
 - [Meeting #3 - With Stakeholder: October 7th - 12:00 PM](#meeting-3---with-stakeholder-october-7th---1200-pm)
+- [Meeting #4: October 7th - 12:30 PM](#meeting-4-october-7th---1230-pm)
 
 ---
 
@@ -227,3 +228,34 @@
 - Provide the stakeholder with our availabilities for biweekly meetings.
 - Yasmine: update personas.
 - Add Thibeault to our Github
+
+---
+
+# Meeting #4: October 7th - 12:30 PM
+### Attendance:
+- Yasmine Hilout
+- Ali Fethanat
+- Gabriel Dubois
+- Kade Keating
+- Louis Villemure
+- Liam Deglais
+- Philip Frattolillo
+- Samuel Wong
+- Xavier Guertin
+- Justin Cheng
+
+**Absent:**
+- Thibault Languillat (Stakeholder)
+
+**Note taker:** Yasmine Hilout
+
+### Notes:
+
+1. **Vote for NX**:
+    - Team voted on whether to use NX for the project.
+    - **Decision:** We voted **yes** to use NX.
+
+### Action Items:
+- All: Begin implementation using NX.
+
+---
