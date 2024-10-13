@@ -2,23 +2,20 @@
 
 ## Overview
 
-In this iteration, our team focused on establishing the foundational elements of the project, including basic infrastructure setup, initial project documentation, and architecture planning. However, due to changes in requirements and the need for stakeholder approval, the development progress has been slower than anticipated.
+In this iteration, our team worked on setting up the foundational elements of the project, including basic infrastructure, initial project documentation, and planning the system architecture. We encountered some delays in progress due to awaiting stakeholder feedback on key aspects of the project.
 
 ## Key Accomplishments
-- Set up basic infrastructure, including initial project repository and Docker containers.
-- Created preliminary project documentation to outline our architecture and workflows.
-- Established communication with the stakeholder regarding architecture and UI requirements.
+- Established the initial project structure and documentation.
+- Defined, updated, and finalized the system architecture and tech stack proposal.
+- Received updated UI requirements from the stakeholder.
 
 ## Challenges
-- **Stakeholder Delays:** The stakeholder's evolving requirements, particularly around the architecture and datasets, caused delays in finalizing our project approach.
-- **Dataset Uncertainty:** We are still waiting on the stakeholder to provide key datasets, which is preventing us from fully designing the backend and frontend data flows.
-- **Slow Progress:** Due to frequent waits for stakeholder feedback, the overall team pace was slower than expected.
+- **Stakeholder Approval:** We had to wait for confirmation and more details on the project requirements, which slowed down the initial progress.
+- **Slow Pace:** Progress has been slower than expected, but we expect to move faster once development begins.
 
 ## Next Steps
-- Awaiting the delivery of necessary datasets to begin data integration and refine backend services.
-- Continue working on project mockups and initial UI planning based on updated stakeholder feedback.
-- Improve internal coordination to keep progress moving independently where possible, even when waiting for stakeholder responses.
+- Begin creating UI mockups based on updated requirements.
+- Improve internal coordination to keep moving forward in parallel while awaiting further feedback.
 
 ---
-
-We will continue to refine our approach in the next iteration as we receive additional details from the stakeholder.
+We will aim to improve our pace and continue with development in the next iteration.
