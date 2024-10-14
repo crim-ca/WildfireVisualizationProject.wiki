@@ -14,7 +14,7 @@
 - Gabriel Dubois
 - Kade Keating
 - Louis Villemure
-- Liam Deglais
+- Liam Daigle
 - Philip Frattolillo
 - Samuel Wong
 - Xavier Guertin
