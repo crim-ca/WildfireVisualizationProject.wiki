@@ -18,6 +18,18 @@ The software architecture outlined in this document is a **proposed solution** a
 ## 1. Introduction
 This report outlines the proposed software architecture for the wildfire visualization platform project. The system aims to visualize historical wildfire data, with plans to integrate multiple datasets for future simulations and communication protocols across jurisdictions. This platform will be built using a **Frontend-Backend split architecture** that follows the **MVC (Model-View-Controller)** pattern for the frontend and **REST API architecture** for the backend.
 
+### Architecture Overview
+
+The following diagram provides a visual representation of the system's overall architecture, showcasing the interaction between the Presentation Layer, Business Layer, and Data Layer. This architecture follows a standard n-tier approach, with each layer having distinct responsibilities and interacting through well-defined interfaces. 
+
+- **Presentation Layer**: Responsible for rendering the UI and handling user interactions.
+- **Business Layer**: Manages business logic, data processing, and services.
+- **Data Layer**: Stores and provides access to geospatial and application data.
+
+Below is the architecture diagram that illustrates these layers and the flow of data between them:
+
+![image](https://github.com/user-attachments/assets/2e850ad4-cb03-4e2a-a384-4930a65094f1)
+
 ---
 
 ## 2. Key Architecture Components
