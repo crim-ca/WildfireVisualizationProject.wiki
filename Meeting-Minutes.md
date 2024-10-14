@@ -4,6 +4,7 @@
 - [Meeting #2: October 6th - 10:12 AM](#meeting-2-october-6th---1012-am)
 - [Meeting #3 - With Stakeholder: October 7th - 12:00 PM](#meeting-3---with-stakeholder-october-7th---1200-pm)
 - [Meeting #4: October 7th - 12:30 PM](#meeting-4-october-7th---1230-pm)
+- [Meeting #5: October 13th - 10:00 AM](#meeting-5-october-13th---1000-am)
 
 ---
 
@@ -259,3 +260,38 @@
 - All: Begin implementation using NX.
 
 ---
+
+# Meeting #5: October 13th - 10:00 AM
+
+**Attendees:**
+- Yasmine Hilout
+- Ali Fetanat
+- Gabriel Dubois
+- Kade Keating
+- Louis Villemure
+- Liam Deglais
+- Philip Frattolillo
+- Samuel Wong
+- Xavier Guertin
+- Justin Cheng
+
+**Absents:**
+- Louis Villemure
+
+**Note Taker:** Yasmine Hilout
+
+### Notes:
+1. This week, the infrastructure for both frontend and backend was set up using Nx. However, Nx does not support Spring Boot. Unit tests for both frontend and backend still need to be configured; currently, only test files exist, but no testing dependencies are set up. The backend was built in IntelliJ and is functioning correctly.
+   
+   **Docker:**
+   - Sam believes we do not need a Docker agent, neither locally.
+   - Pushing to the main branch in GitHub Actions will trigger a Docker Hub process that will containerize at every build, and we will download the images created from this containerization.
+   - We can upload it directly to the pipeline—a Docker pipeline.
+   - We need to verify if Docker is set up.
+   - GeoServer needs to be configured.
+
+### Action Items:
+- Set up GeoServer.
+- Set up SonarQube.
+- Complete remaining tasks for the end of iteration 2.
+- Respond to Thibeault’s latest requirements specification, including any questions.
