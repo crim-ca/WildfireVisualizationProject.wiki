@@ -10,7 +10,7 @@
 # Meeting #1: September 29th. - 10:00 AM
 ### Attendance:
 - Yasmine Hilout
-- Ali Fethanat
+- Ali Fetanat
 - Gabriel Dubois
 - Kade Keating
 - Louis Villemure
