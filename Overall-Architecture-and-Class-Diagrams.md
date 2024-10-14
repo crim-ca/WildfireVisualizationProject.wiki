@@ -32,9 +32,30 @@ Below is the architecture diagram that illustrates these layers and the flow of 
 
 ---
 
-## 2. Key Architecture Components
+## 2. Application Workflow Diagrams
 
-### 2.1 Frontend-Backend Interaction
+The following diagrams represent the key workflows of the wildfire visualization platform. These flowcharts outline how the application is launched, the process of checking configurations, and the steps involved in loading the application with datasets for visualization. Understanding these workflows helps provide clarity on the sequence of operations and the system's behavior during critical functions.
+
+1. **Launch Application**: Illustrates the process of initializing and starting the application.
+<img src="https://github.com/user-attachments/assets/38fa71c6-1150-4445-8792-0106313064d7" width="400"/>
+
+
+2. **Application Configuration Check**: Describes how the system checks its configurations to ensure all necessary settings are in place before proceeding.
+<img src="https://github.com/user-attachments/assets/28b32f23-ba1a-4ff2-bc80-3cc293947d57" width="400"/>
+
+3. **Dataset Configuration Check**: Explains the process of validating the dataset configurations for visualization.
+<img src="https://github.com/user-attachments/assets/7cfe46f9-bbb5-43b3-a6d2-2fdd3e8b9881" width="400"/>
+
+
+4. **Load Application**: Details how the application loads datasets and prepares the interface for user interaction.
+<img src="https://github.com/user-attachments/assets/d5194e45-08e0-435c-a5e7-1340bab6970d" width="400"/>
+
+
+---
+
+## 3. Key Architecture Components
+
+### 3.1 Frontend-Backend Interaction
 The frontend (built with Angular) will communicate with the backend (Spring Boot) via RESTful APIs. The frontend will send HTTP requests to the backend to retrieve or process data, and the backend will return data in JSON format.
 
 ### Example Interaction Flow:
@@ -44,19 +65,19 @@ The frontend (built with Angular) will communicate with the backend (Spring Boot
 4. The backend returns the processed data in JSON format.
 5. The frontend renders the data on the map, displaying wildfire events, weather conditions, and other relevant information.
 
-### 2.2 Key Frontend Components:
+### 3.2 Key Frontend Components:
 - **Map Component**: Displays interactive maps with wildfire and weather data.
 - **Data Visualization Component**: Renders graphs, charts, and filters for analyzing the data.
 - **User Interaction Component**: Allows users to filter and interact with the data (e.g., zoom, filter by time).
 
-### 2.3 Key Backend Components:
+### 3.3 Key Backend Components:
 - **Controller Layer**: Defines the API endpoints (e.g., `/api/wildfires`, `/api/weather`).
 - **Service Layer**: Implements business logic, including data fusion, processing, and validation.
 - **Repository Layer**: Manages database queries and local data storage.
 
 ---
 
-## 3. Data Flow
+## 4. Data Flow
 
 ### Data Fusion
 The backend will be responsible for merging multiple datasets (wildfire, geographic, meteorological) into a coherent dataset for visualization.
@@ -66,14 +87,14 @@ To improve performance, the backend will implement caching mechanisms to store f
 
 ---
 
-## 4. Future Considerations
+## 5. Future Considerations
 This architecture is flexible to future enhancements, including:
 - **Simulation of Wildfire Data**: For training and predictive modeling.
 - **Communication Protocols**: To integrate with emergency response teams and government jurisdictions.
 
 ---
 
-## 5. Conclusion
+## 6. Conclusion
 This software architecture proposition provides a robust, scalable, and maintainable foundation for building the wildfire visualization platform. By leveraging modern frameworks like Angular and Spring Boot, combined with best practices in CI/CD and containerization, the platform will meet current visualization needs and be adaptable to future features.
 
 **Note**: Class diagrams and other specific components will be added soon, once the final work package is received from the stakeholders.
