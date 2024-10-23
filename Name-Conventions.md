@@ -10,7 +10,7 @@ We will use naming conventions as provided in the [code conventions of Java.](ht
 
 # Git Conventions
 ### Commit message conventions:
-#### General Structure: `<GitHub-Task-ID>-<type>(<scope>):<description>`
+#### General Structure: `<type>(<scope>): <description>`
 * `<type>`: Describes the purpose of a commit. Examples:
   - `feat`: A new feature
   - `fix`: Bug fix
