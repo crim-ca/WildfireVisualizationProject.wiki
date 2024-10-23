@@ -47,7 +47,7 @@ We will use naming conventions as provided in the [code conventions of Java.](ht
 ***
 
 ### Pull request conventions
-#### General Title Structure: ` <GitHub-Task-ID>-<type>(<scope>):/<description> `
+#### General Title Structure: ` <GitHub-Task-ID>-<type>(<scope>):<description> `
 
 Here is a template to maintain consistency throught Pull Requests:
 ```
