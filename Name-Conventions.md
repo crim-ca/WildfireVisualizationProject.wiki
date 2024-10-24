@@ -10,22 +10,12 @@ We will use naming conventions as provided in the [code conventions of Java.](ht
 
 # Git Conventions
 ### Commit message conventions:
-#### General Structure: `<type>(<scope>): <description>`
-* `<type>`: Describes the purpose of a commit. Examples:
-  - `feat`: A new feature
-  - `fix`: Bug fix
-  - `style`: Change that does not affect logic
-  - `docs`: Documentation changes
-  - `refactor`: Code changes that does not fix a bug or add a feature
-  - `test`: Adding or updating tests
-  - `chore`: Maintenance tasks (e.g., updating dependencies)
-
-* `<scope>`: Indicates the part of the project affected, since we are in a monorepo architecture. (e.g., api, auth, ui).
-* `<subject>`: A brief and clear description of the changes.
+#### General Structure: `<detailed_description>`
+* `<detailed_description>`: Clear description of the changes.
 
 **Example**:
 
-* `feat(auth): add OAuth login support`
+* `Added OAuth login support in Login.tsx`
 
 ### **Commits should be small and focused on specific change!!**
 ***
