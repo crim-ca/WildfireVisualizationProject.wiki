@@ -59,3 +59,6 @@ Attach screenshots demonstrating the changes.
 Anything else relevant for the reviewers to know.
 ```
 
+
+# Example
+Please refer to the following [PR](https://github.com/XavierGuertin/WildfireVisualizationProject/pull/49).
