@@ -11,7 +11,7 @@ We will use naming conventions as provided in the [code conventions of Java.](ht
 # Git Conventions
 ### Commit message conventions:
 #### General Structure: `<detailed_description>`
-* `<detailed_description>`: Clear description of the changes.
+* `<GitHub-Task-ID>`: Clear description of the changes.
 
 **Example**:
 
@@ -37,7 +37,7 @@ We will use naming conventions as provided in the [code conventions of Java.](ht
 ***
 
 ### Pull request conventions
-#### General Title Structure: ` <GitHub-Task-ID>-<type>(<scope>):<description> `
+#### General Title Structure: ` <GitHub-Task-ID>-<type>(<scope>): <description> `
 
 Here is a template to maintain consistency throught Pull Requests:
 ```
