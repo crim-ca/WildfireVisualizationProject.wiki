@@ -295,3 +295,71 @@
 - Set up SonarQube.
 - Complete remaining tasks for the end of iteration 2.
 - Respond to Thibeault’s latest requirements specification, including any questions.
+
+---
+
+# Meeting #4: October 7th - 12:30 PM
+### Attendance:
+- Yasmine Hilout
+- Ali Fethanat
+- Gabriel Dubois
+- Kade Keating
+- Louis Villemure
+- Liam Deglais
+- Philip Frattolillo
+- Samuel Wong
+- Xavier Guertin
+- Justin Cheng
+
+**Absent:**
+- Thibault Languillat (Stakeholder)
+
+**Note taker:** Yasmine Hilout
+
+### Notes:
+
+1. **Vote for NX**:
+    - Team voted on whether to use NX for the project.
+    - **Decision:** We voted **yes** to use NX.
+
+### Action Items:
+- All: Begin implementation using NX.
+
+---
+
+# Meeting #6: October 27th - 10:00 AM
+
+**Attendees:**
+- Yasmine Hilout
+- Ali Fetanat
+- Gabriel Dubois
+- Kade Keating
+- Louis Villemure
+- Liam Deglais
+- Philip Frattolillo
+- Justin Cheng
+
+**Absents:**
+- Xavier Guertin
+- Sam Wong
+
+**Note Taker:** Louis Villemure
+
+### Notes:
+
+This week the team was unable to get much work in given the midterm examination period. Many team members are having trouble running the app locally due to dependency issues. Volume will pick up in the upcoming week.
+
+Xavier set up docker and containerized frontend, backend, and db. Fixed Sonarqube quality gate issues and Nx cloud. 
+
+Liam has been working on CI/CD tests.
+
+Louis and Ali worked on containerizing Geoserver. After a lot of trial and error, Ali was able to set up docker and was able to pull an image and run it locally.
+
+Kade has been working on the presentation for the 1st release.
+
+Justin has been working on setting up the unit tests for springboot.
+
+### Action Items:
+- Finish any tasks from iteration 3
+- Work on assigned tasks for frontend
+- Goal is to have a ui prototype for release 1
