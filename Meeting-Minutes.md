@@ -5,6 +5,7 @@
 - [Meeting #3 - With Stakeholder: October 7th - 12:00 PM](#meeting-3---with-stakeholder-october-7th---1200-pm)
 - [Meeting #4: October 7th - 12:30 PM](#meeting-4-october-7th---1230-pm)
 - [Meeting #5: October 13th - 10:00 AM](#meeting-5-october-13th---1000-am)
+- [Meeting #7: October 27th - 10:00 AM](#meeting-7-october-27th---1000-am)
 
 ---
 
@@ -327,7 +328,7 @@
 
 ---
 
-# Meeting #6: October 27th - 10:00 AM
+# Meeting #7: October 27th - 10:00 AM
 
 **Attendees:**
 - Yasmine Hilout
