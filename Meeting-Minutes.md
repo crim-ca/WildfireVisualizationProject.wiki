@@ -5,6 +5,7 @@
 - [Meeting #3 - With Stakeholder: October 7th - 12:00 PM](#meeting-3---with-stakeholder-october-7th---1200-pm)
 - [Meeting #4: October 7th - 12:30 PM](#meeting-4-october-7th---1230-pm)
 - [Meeting #5: October 13th - 10:00 AM](#meeting-5-october-13th---1000-am)
+- [Meeting #6: October 20th - 10:00 AM](#meeting-6-october-20th---1000-am)
 - [Meeting #7: October 27th - 10:00 AM](#meeting-7-october-27th---1000-am)
 
 ---
@@ -325,6 +326,78 @@
 
 ### Action Items:
 - All: Begin implementation using NX.
+
+---
+
+# Meeting #6: October 20th - 10:00 AM
+
+### Attendance:
+- Yasmine Hilout
+- Ali Fethanat
+- Gabriel Dubois
+- Kade Keating
+- Liam Deglais
+- Philip Frattolillo
+- Samuel Wong
+- Xavier Guertin
+- Justin Cheng
+
+**Absent:**  
+- Louis Villemure
+
+**Note Taker:** Yasmine Hilout
+
+### Notes:
+#### Roundtable Updates:
+- **Yasmine**:  
+  - Analyzed updated requirements with Phil and Sam, prepared questions for clarification.
+  - Updated Epics and User Stories in the Work Breakdown document to match new requirements.
+  - Completed the architecture diagram and uploaded it to the wiki.
+  - Started brainstorming UI inspiration for mockups with Phil.
+  - Drafted potential API endpoints in the API_Stakeholder document; needs review with Sam before project setup.
+
+- **Sam**:  
+  - Reviewed updated requirements.
+
+- **Ali**:  
+  - Encountered integration issues with GeoServer and the backend.
+  - Suggested setting up the backend before integrating GeoServer.
+  - Reviewed team documents.
+
+- **Gabriel**:  
+  - Wants to ensure SonarQube setup is complete.
+  - Noted potential security threats in the Docker file.
+
+- **Justin**:  
+  - Developed the deployment diagram.
+
+- **Kade**:  
+  - Needs to start working on tasks this week.
+
+- **Liam**:  
+  - Discussed CI/CD pipeline with Xavier.
+
+- **Phil**:  
+  - Conducted research on datasets.
+  - Performed OpenLayer tests.
+  - Plans to work on the database with Sam this iteration.
+
+- **Xavier**:  
+  - Set up Docker and PostgreSQL locally.
+  - Attempted to containerize PostgreSQL in Docker.
+  - Created SpringBoot components.
+  - Worked on NX Cloud with Liam.
+  - Set up SonarQube.
+  - Changed naming conventions.
+
+#### Additional Notes:
+- Sam mentioned the possibility of using a Dockerized version of GeoServer.
+
+### Action Items:
+- Plan tasks for Iteration 3.
+- Yasmine: Link issues to user stories in GitHub.
+- Discuss PRs (Gab).
+- Plan Iterations 3 & 4 for Release 1.
 
 ---
 
