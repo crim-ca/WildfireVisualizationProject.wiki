@@ -347,6 +347,8 @@
 
 ### Notes:
 
+Yasmine worked on UI mockups, which have been broken down into tasks and assigned for implementation for release 1.
+
 This week the team was unable to get much work in given the midterm examination period. Many team members are having trouble running the app locally due to dependency issues. Volume will pick up in the upcoming week.
 
 Xavier set up docker and containerized frontend, backend, and db. Fixed Sonarqube quality gate issues and Nx cloud. 
