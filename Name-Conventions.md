@@ -9,18 +9,11 @@ and kebab-case for files and folders names (e.g., user-profile.component.ts)
 We will use naming conventions as provided in the [code conventions of Java.](https://www.oracle.com/java/technologies/javase/codeconventions-namingconventions.html)
 
 # Git Conventions
-### Commit message conventions:
-#### General Structure: `<detailed_description>`
-* `<GitHub-Task-ID>` - Clear description of the changes.
+## Pull Request Title:
+### General Title Structure: 
+* ` <GitHub-Task-ID>-<type>([optional scope]): <description> `
 
-**Example**:
-
-* `#1 - Added OAuth login support in Login.tsx`
-
-### **Commits should be small and focused on specific change!!**
-***
-### Branch naming conventions
-#### General Structure: ` <type>/<short-description> `
+#### Type list:
 * `<type>`: Describes the purpose of a commit. Examples:
   - `feat/` for new feature
   - `fix/`: for bug fix
@@ -28,18 +21,33 @@ We will use naming conventions as provided in the [code conventions of Java.](ht
   - `hotfix/`: for urgent fixes
   - `test/`: for test changes
 
-* `<short-description>`: A few keywords describing the branch's purpose, separated by dashes.
+#### **Example**:
 
+* `#37 - feat(docker): Setting Up Docker`
+
+## Commit message conventions:
+### General Structure:
+* `<GitHub-Task-ID> - Clear description of the changes.`
+
+#### **Example**:
+* `#1 - Added OAuth login support in Login.tsx`
+
+#### **Commits should be small and focused on specific change!!**
+***
+## Branch naming conventions
+### General Structure: 
+* `<GitHub-Task-ID> - <short-description> `
+
+* `<short-description>`: A few keywords describing the branch's purpose, separated by dashes.
 
 **Example**:
 
-* `fix/navbar-alignment`
+* `#12 - navbar-alignment`
 ***
 
-### Pull request conventions
-#### General Title Structure: ` <GitHub-Task-ID>-<type>(<scope>): <description> `
+### Pull request description
 
-Here is a template to maintain consistency throught Pull Requests:
+Here is a template to maintain consistency through Pull Requests:
 ```
 ### Summary
 Provide a short description of what changes are introduced.
