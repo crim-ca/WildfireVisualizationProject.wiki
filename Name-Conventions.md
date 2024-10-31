@@ -11,11 +11,11 @@ We will use naming conventions as provided in the [code conventions of Java.](ht
 # Git Conventions
 ### Commit message conventions:
 #### General Structure: `<detailed_description>`
-* `<GitHub-Task-ID>`: Clear description of the changes.
+* `<GitHub-Task-ID>` - Clear description of the changes.
 
 **Example**:
 
-* `Added OAuth login support in Login.tsx`
+* `#1 - Added OAuth login support in Login.tsx`
 
 ### **Commits should be small and focused on specific change!!**
 ***
