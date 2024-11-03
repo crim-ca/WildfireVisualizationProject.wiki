@@ -1,3 +1,5 @@
+Here is the bug reporting template to follow, also label it as a bug:
+
 **Title:** [Bug] Short Description of the Bug
 
 **Description:**
