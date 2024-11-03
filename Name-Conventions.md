@@ -36,7 +36,7 @@ We will use naming conventions as provided in the [code conventions of Java.](ht
 ***
 ## Branch naming conventions
 ### General Structure: 
-* `<GitHub-Task-ID-WITHOUT-HASHTAG>/<short-description> `
+* `<GitHub-Task-ID-WITHOUT-HASHTAG>/<initials(optional)>-<short-description> `
 
 * `<short-description>`: A few keywords describing the branch's purpose, separated by dashes.
 
