@@ -36,13 +36,13 @@ We will use naming conventions as provided in the [code conventions of Java.](ht
 ***
 ## Branch naming conventions
 ### General Structure: 
-* `<GitHub-Task-ID>/<short-description> `
+* `<GitHub-Task-ID-WITHOUT-HASHTAG>/<short-description> `
 
 * `<short-description>`: A few keywords describing the branch's purpose, separated by dashes.
 
 **Example**:
 
-* `#12/navbar-alignment`
+* `12/navbar-alignment`
 ***
 
 ### Pull request description
