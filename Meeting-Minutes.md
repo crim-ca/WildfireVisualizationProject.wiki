@@ -6,7 +6,8 @@
 - [Meeting #4: October 7th - 12:30 PM](#meeting-4-october-7th---1230-pm)
 - [Meeting #5: October 13th - 10:00 AM](#meeting-5-october-13th---1000-am)
 - [Meeting #6: October 20th - 10:00 AM](#meeting-6-october-20th---1000-am)
-- [Meeting #7: October 27th - 10:00 AM](#meeting-7-october-27th---1000-am)
+- [Meeting #7 - With Stakeholder: October 21st - 12:00 PM](#meeting-7---with-stakeholder-october-21st---1200-pm)
+- [Meeting #8: October 27th - 10:00 AM](#meeting-8-october-27th---1000-am)
 
 ---
 
@@ -401,7 +402,74 @@
 
 ---
 
-# Meeting #7: October 27th - 10:00 AM
+# Meeting #7 - With Stakeholder: October 21st - 12:00 PM
+
+### Attendance:
+- Yasmine Hilout
+- Ali Fethanat
+- Gabriel Dubois
+- Kade Keating
+- Louis Villemure
+- Liam Deglais
+- Philip Frattolillo
+- Samuel Wong
+- Xavier Guertin
+- Justin Cheng
+- Thibault Languillat (Stakeholder)
+
+**Absent:**  
+- None
+
+**Note taker:** Yasmine Hilout
+
+### Notes:
+
+Just before the meeting, the stakeholder addressed some of our questions about the updated requirements. We then asked for further clarification. Here’s a summary of the questions and answers:
+
+#### Questions and Answers:
+
+- **First pull of data should be online, but after that, you wouldn’t need to download data anymore, correct?**  
+  - **Answer:** That’s correct, assuming nothing changes. If any information in the JSON file is updated, you will need to refresh the data. It would be a nice feature to only update the parts of the data that have changed. Most systems support partial downloads for such updates.
+
+- **When you say a user selects a dataset:**
+  - Does the user simply zoom in on a place on the map?
+  - Does the user need to enter a geographic zone to display corresponding satellite imagery?
+  - Or should the data start rendering when zoom is at a certain range?
+    - If so, what specific range should we start visualizing the data at?
+  - **Answer:** Until a dataset is selected, the interface should not display satellite imagery, as this will speed up the application. The dataset’s location should be marked with a pin on the map. The user can select it by clicking on the pin or choosing it from the side panel. If region-based selection is activated, the side panel should only display datasets corresponding to visible pins.
+
+- **You replaced WPS with OGC API. What does that mean? Didn’t you say you wanted us to call your endpoint for data? Why are we fetching from OGC API?**  
+  - **Answer:** After consulting with my geo expert, we decided WPS is too different from our current standards, and it would be challenging to ensure compatibility. We will focus on OGC standards as we create compatible datasets. I plan to add my geo expert to the project next month.
+
+- **Regarding "The option to reduce the list of datasets based on the current region should be managed by a toggle button"—is our interpretation correct?**
+  - **Interpretation:**
+    - Toggle on: Display datasets based on the current map region.
+    - Toggle off: Show all available datasets. If a dataset outside the current region is selected, the map will navigate to the relevant area.
+  - **Answer:** Yes, that interpretation is correct.
+
+- **Can multiple layers be displayed at the same time?**  
+  - **Answer:** Yes, multiple layers can be displayed simultaneously. For example, one layer could represent the burnt area geometry, another could show vegetation segmentation, and another ground temperature. Users should be able to select which layers are displayed and in what order.
+
+- **Now that we’re using STAC items or WFS datasets, will we still use WMS and WCS?**  
+  - **Answer:** We may use WMS, but WCS won’t be used.
+
+- **Regarding the dataset example from [Nature article](https://www.nature.com/articles/s41597-024-03436-4/tables/3), what specific data would you want?**  
+  - **Answer:** All the information is relevant for wildfire prediction and management, though the dataset doesn’t follow our standard and can't be used as is.
+
+#### Additional Notes from Stakeholder:
+- **Dataset Selection:** Each dataset will correspond to one fire event.
+- **GeoServer Compatibility:** GeoServer is compatible with the OGC API.
+- **Offline Mode:** In offline mode, users will work with the latest selected dataset.
+- **Config File for Data Scientists:** A config file will allow data scientists to change datasets. Options include an edit button in the UI or direct manual edits in the config file.
+
+### Action Items:
+- Send the stakeholder our mockups and architecture diagram.
+- Await feedback from the stakeholder’s geo expert and the dataset endpoint.
+
+
+---
+
+# Meeting #8: October 27th - 10:00 AM
 
 **Attendees:**
 - Yasmine Hilout
