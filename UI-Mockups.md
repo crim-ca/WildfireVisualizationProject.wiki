@@ -46,6 +46,52 @@ The interface features:
 - Collect feedback and make necessary adjustments to improve the design.
 - Develop mockups for additional pages, such as simulation setup, detailed statistics, and user settings.
 
-### Feedback
+## UI Updates
 
-Feel free to add comments, suggestions, or feedback to this page by editing the wiki or creating an issue in the repository.
+### Recent Enhancements
+
+We have updated the UI based on user feedback and improved requirements for a better user experience. Below are the recent additions and changes implemented in the Wildfire Visualization Platform:
+
+#### Key UI Enhancements
+
+- **Full-Screen Button**: Added a full-screen button. This is already an integrated feature of OpenLayers.
+- **Collapsible Sidebars**: Each sidebar, including **Metadata**, **Available Datasets**, and **Views**, now has arrows for collapsing and expanding. This allows users to maximize their viewing area by hiding panels as needed.
+- **Updated Color Scheme**: We adopted the CRIM theme colors, featuring blue and grey, to enhance visual coherence and readability.
+
+#### New Control Buttons
+
+We refactored and expanded the settings buttons for improved functionality:
+
+1. **Endpoint Button**: Opens a pop-up window for adding new endpoints. Users can view the current state and details of previously added endpoints within this dialog.
+2. **Language Selection**: A dedicated button now allows users to choose between English and French, improving accessibility for bilingual users.
+3. **Reset Button**: This button is now split into two functions:
+   - **Factory Reset**: Completely resets the application, including deletion of all data, simulation configurations, and configuration files, starting the app fresh. A confirmation message ensures that users are certain before proceeding.
+   - **Standard Reset**: Clears only cached data and simulation configurations but retains the primary application settings.
+
+### Updated Mockups
+
+The following mockup images illustrate these UI enhancements:
+
+1. **Refactored Dashboard**  
+   <img src="https://github.com/user-attachments/assets/95c4ac6d-8eb4-443b-b06a-1ef080789418" width="500">
+
+
+2. **Endpoint Prompt Popup**  
+   <img src="https://github.com/user-attachments/assets/111b8d9b-8156-4642-843b-3cb2c20969dc" width="500">
+
+
+3. **Language Selection**  
+   <img src="https://github.com/user-attachments/assets/2c7dc4e5-07f4-49a2-9bbb-87e246555925" width="500">
+
+
+4. **Reset Settings Function**  
+   <img src="https://github.com/user-attachments/assets/54c380bd-bd16-4189-90f4-620e282a3e03" width="500">
+
+
+5. **Collapsed Sidebars Dashboard**  
+   <img src="https://github.com/user-attachments/assets/639b4706-5eb5-4c45-997e-ecc9b03ad9df" width="500">
+
+---
+
+Feel free to add comments or suggestions in this section or create an issue in the repository to provide feedback on the recent updates.
+
