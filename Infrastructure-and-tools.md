@@ -16,7 +16,7 @@ The platform’s current focus is to visualize historical wildfire data while en
 - **React**: React will be used for developing the user interface. It's a very strong and reliable frontend UI that excels in creating dynamic UI components. This is perfect for what we need, as we will be dynamically loading a lot of data from our backend to the frontend.
 
 ### 1.2 Mapping Tools:
-- **OpenLayers** (TBD): OpenLayers is an open-source JavaScript library for embedding interactive maps. It will allows custom map layers and can integrate with various data sources.
+- **OpenLayers**: OpenLayers is an open-source JavaScript library for embedding interactive maps. It will allows custom map layers and can integrate with various data sources.
 
 ### 1.3 CSS Framework:
 - **Styled-Components** or **Tailwind CSS**: These frameworks simplify the design process, ensuring the interface is responsive and visually appealing.
