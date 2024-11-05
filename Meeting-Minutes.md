@@ -8,6 +8,7 @@
 - [Meeting #6: October 20th - 10:00 AM](#meeting-6-october-20th---1000-am)
 - [Meeting #7 - With Stakeholder: October 21st - 12:00 PM](#meeting-7---with-stakeholder-october-21st---1200-pm)
 - [Meeting #8: October 27th - 10:00 AM](#meeting-8-october-27th---1000-am)
+- [Meeting #9: November 3rd - 10:00 AM](#meeting-9-november-3rd---1000-am)
 
 ---
 
@@ -507,3 +508,86 @@ Justin has been working on setting up the unit tests for springboot.
 - Finish any tasks from iteration 3
 - Work on assigned tasks for frontend
 - Goal is to have a ui prototype for release 1
+
+---
+
+# Meeting #9: November 3rd - 10:00 AM
+### Attendance:
+- Yasmine Hilout
+- Ali Fetanat
+- Gabriel Dubois
+- Kade Keating
+- Louis Villemure
+- Liam Deglais
+- Philip Frattolillo
+- Samuel Wong
+- Xavier Guertin
+- Justin Cheng
+
+**Absent:**
+- Thibault Languillat (Stakeholder)
+
+**Note taker:** Yasmine Hilout
+
+### Roundtable:
+- **Sam:** 
+  - Made a list of progress for release 1, focusing on what we’re going to be graded on. Finished his task for the loading screen. 
+  - Created a document for the mockup to take notes.
+  
+- **Phil:**
+  - Worked on UI tasks, refactoring a few things and addressing native language display for countries—looking to display in French/English. 
+
+- **Liam:**
+  - Worked on UI for metadata and identified an issue due to nx cloud, adjusting the naming convention to avoid starting branch names with “#” to prevent CI failures. 
+  - Left tasks for CI: connecting to the cloud and adding SonarCube for coverage files.
+
+- **Ali & Louis:**
+  - Found an image for GeoServer and are trying to integrate it into the Docker file, currently encountering initialization errors.
+
+- **Kade:** 
+  - Finished the presentation for Release 1 but still has UI tasks pending.
+
+- **Justin:**
+  - Completed setting up JUnit for the backend Spring Boot and is available for new tasks.
+
+- **Yasmine:**
+  - Gave the stakeholder the latest mockup and architecture diagram. He replied, stating he would review them before the next meeting and mentioned that the synthetic dataset is ready, with the corresponding JSON file to be available shortly.
+  - Focused on developing the UI component and planned to work on the Available Datasets sidebar.
+
+- **Xavier:**
+  - Set up Docker and is creating a project for Docker configurations and images, having set up the frontend for team access.
+
+- **Gabriel:**
+  - Created a PR and started working on a UI task while coordinating with Justin to add a plugin for coverage.
+
+### Action Items:
+- **Decision:** Rule: Set two people to do reviews. No PR should be reviewed by less than two people.
+- Review feedback from the TA and stakeholder.
+- Update the mockup and add it to the wiki.
+- Ask Languillat for feedback on the mockup, including colors and search functionalities.
+- Clarify PMS-136 terminology.
+- Investigate if a progression bar is part of OpenLayers.
+
+### UI Changes to Do:
+- **Additions:**
+  - Show mockup of collapsed elements.
+  - Add a fullscreen button at the bottom right.
+  - Ensure components have collapse buttons.
+  
+- **Removals:**
+  - Navbar.
+  - Copyright notice at the bottom.
+
+- **Changes:**
+  - Settings should include a factory button, reset button, language options, configuration settings, and a textbox prompt.
+  - Colors should match blue and grey similar to CRIM (stakeholder).
+
+### Structure for Next.js:
+- Map component will be the parent with layers and available datasets.
+
+### Release 1:
+- One week until release 1, with plans for a 30-minute video.
+- Ensure testing and SonarCube report completion, improving code quality through testing and CI/CD.
+- Backend implementation for datasets to begin.
+- Prepare a good UI with dummy data, followed by backend work for available datasets and implementation.
+
