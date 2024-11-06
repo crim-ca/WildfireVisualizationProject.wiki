@@ -19,7 +19,7 @@ The platform’s current focus is to visualize historical wildfire data while en
 - **OpenLayers**: OpenLayers is an open-source JavaScript library for embedding interactive maps. It will allows custom map layers and can integrate with various data sources.
 
 ### 1.3 CSS Framework:
-- **Styled-Components** or **Tailwind CSS**: These frameworks simplify the design process, ensuring the interface is responsive and visually appealing.
+- **Tailwind CSS**: These frameworks simplify the design process, ensuring the interface is responsive and visually appealing.
 
 ### 1.4 Testing:
 - **Jest** (Unit Testing) and **Cypress** (End-to-End Testing): Jest is fully integrated into the React ecosystem, meaning that it will allow us to create unit tests without worrying about conflicts between the libraries. Cypress is an end-to-end testing tool that our team is very familiar with. It allows for easy and efficient end-to-end testing.
