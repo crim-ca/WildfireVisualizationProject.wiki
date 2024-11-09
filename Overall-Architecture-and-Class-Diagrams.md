@@ -75,6 +75,10 @@ The frontend (built with Angular) will communicate with the backend (Spring Boot
 - **Service Layer**: Implements business logic, including data fusion, processing, and validation.
 - **Repository Layer**: Manages database queries and local data storage.
 
+### 3.4 Domain Diagram:
+![image](https://github.com/user-attachments/assets/4752e2b0-9f55-472c-a243-cd403acde9c5)
+
+
 ---
 
 ## 4. Data Flow
