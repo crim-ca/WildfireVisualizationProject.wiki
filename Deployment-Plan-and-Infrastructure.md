@@ -91,6 +91,4 @@ Scalability Concerns: Use auto-scaling features in NX Cloud to ensure seamless s
 
 Security Threats: Perform regular security audits, including penetration testing, to safeguard sensitive wildfire and resource data.
 
-
-
-
+![image](https://github.com/user-attachments/assets/57f97ed1-a036-4555-b449-601cc1da9844)
