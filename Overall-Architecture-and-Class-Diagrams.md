@@ -28,7 +28,7 @@ The following diagram provides a visual representation of the system's overall a
 
 Below is the architecture diagram that illustrates these layers and the flow of data between them:
 
-![image](https://github.com/user-attachments/assets/2e850ad4-cb03-4e2a-a384-4930a65094f1)
+![ArchitectureDiagram drawio](https://github.com/user-attachments/assets/86f6114a-a0ed-401e-b8d8-75c1ba4d6f97)
 
 ---
 
