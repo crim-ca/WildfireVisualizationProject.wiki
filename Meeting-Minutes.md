@@ -9,6 +9,7 @@
 - [Meeting #7 - With Stakeholder: October 21st - 12:00 PM](#meeting-7---with-stakeholder-october-21st---1200-pm)
 - [Meeting #8: October 27th - 10:00 AM](#meeting-8-october-27th---1000-am)
 - [Meeting #9: November 3rd - 10:00 AM](#meeting-9-november-3rd---1000-am)
+- [Meeting #10: November 8th - 11:00 AM](#meeting-10-november-8th---1100-am)
 
 ---
 
@@ -590,4 +591,92 @@ Justin has been working on setting up the unit tests for springboot.
 - Ensure testing and SonarCube report completion, improving code quality through testing and CI/CD.
 - Backend implementation for datasets to begin.
 - Prepare a good UI with dummy data, followed by backend work for available datasets and implementation.
+
+
+---
+
+# Meeting #10: November 8th - 11:00 AM
+### Attendance:
+- Yasmine Hilout
+- Ali Fetanat
+- Gabriel Dubois
+- Kade Keating
+- Louis Villemure
+- Liam Deglais
+- Philip Frattolillo
+- Samuel Wong
+- Xavier Guertin
+- Justin Cheng
+- Thibeault Languillat (Stakeholder)
+
+**Absent:**
+- 
+
+**Note taker:** Yasmine Hilout
+
+### Questions & Answers:
+
+- **Q1: Endpoints:**
+  - When we add an endpoint, do we need to flush all the other ones?
+  - If we don’t flush, does it mean we have multiple at a time?
+  - Should we be able to scroll through all the endpoints?
+
+- **A1:**
+  - There will be only one endpoint, which will contain all datasets.
+  - Initially, we thought all datasets from each endpoint would be in the database (local cache). He clarified that only selected datasets would be included.
+  - **Flowchart:**
+    1. **Setting Prompt** → Modify API endpoint
+       - This tells the configuration file to request from the specified endpoint.
+    2. **Save and Exit the settings**
+       - Sends the API endpoint to the backend.
+       - **Backend** queries all the datasets' metadata from this API.
+    3. **[Backend] Generation of Available Datasets**
+       - **[Frontend]** Now displays all datasets.
+    4. The user can click on a dataset to view its metadata.
+    5. **Confirmation Button** for full data retrieval
+       - **[Backend]** Pulls and displays the complete dataset (includes all events, temperature, etc.).
+       - Loading screen appears during data retrieval.
+
+- **Q2: Loading Bar:**
+  - For visualizing download progress, when should the loading bar be displayed?
+    - When selecting an endpoint and uploading a dataset?
+    - Or, when selecting a dataset in the Available Datasets sidebar as it renders?
+
+- **A2:**
+  - The loading should be a progression percentage, allowing the user to continue interaction while visualizing the rendering. 
+  - This approach is akin to progressive or lazy loading (similar to games where the user can still interact while data loads in the background).
+
+### Comments:
+- **Endpoint Description**:
+  - The stakeholder needs to update the endpoint description and will follow up on that.
+- **Geoserver Usage**:
+  - He will see if they will use Geoserver. Geoserver is for displaying large raw datasets, which may not apply to fire events.
+- **Dataset Access**:
+  - He just received the token to upload the synthetic dataset.
+  - Full dataset access will be provided on Monday.
+
+### Architecture Diagram Feedback:
+- **Data Source**:
+  - Original data comes from an external server.
+  - **Current State**:
+    - Appears as if data is loaded from a local database, not a remote source.
+  - **Comments**:
+    - Update the architecture diagram to reflect the external data source.
+    - Uncertainty regarding interactions between Controllers and DTO (Weaver) – likely, interactions will pass through the OGC API.
+  - **Action**:
+    - We will update the architecture diagram accordingly.
+
+### Additional Questions:
+- **Repository Entities?**
+  - Our Answer: Repository entities are a standard part of Spring Boot functionality.
+
+- **Parameter Representation?**
+  - Our Answer: Endpoint parameters will be saved in JSON format in the controller.
+
+### Possible Additional Specifications He will give us (if we are ahead of schedule):
+- Improved UI display options.
+- Editable JSON in the UI (future consideration).
+- Simulation (prediction of future events).
+- Dynamic rendering options.
+
 
