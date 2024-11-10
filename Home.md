@@ -56,13 +56,13 @@ The platform will be primarily used by IMT commanders to streamline decision-mak
 * wildfire forecasting
 
 
-**Number of pages examined:** 27<br>
+**Number of pages examined:** 27<br><br>
 [OroraTech](https://ororatech.com/)<br>
 OroraTech offers wildfire detection and monitoring using satellite-based thermal imagery to alert authorities and track wildfires in real-time.<br>
-**Novelty:** While OroraTech focuses on satellite remote sensing, our platform integrates multiple data sources, including meteorological and topographical data, with predictive modeling and training simulations for a more comprehensive approach to wildfire management.<br>
+**Novelty:** While OroraTech focuses on satellite remote sensing, our platform integrates multiple data sources, including meteorological and topographical data, with predictive modeling and training simulations for a more comprehensive approach to wildfire management.<br><br>
 [Esri](https://www.esri.com/en-us/industries/wildland-fire/overview)<br>
 Esri provides GIS-based solutions for wildfire management, offering spatial data visualization and fire behavior modeling to assist in operational planning.<br>
-**Novelty:** Our platform expands on Esri’s GIS capabilities by integrating real-time data from diverse sources and incorporating interoperability with existing wildfire systems, as well as a synthetic training environment for wildfire commanders.<br>
+**Novelty:** Our platform expands on Esri’s GIS capabilities by integrating real-time data from diverse sources and incorporating interoperability with existing wildfire systems, as well as a synthetic training environment for wildfire commanders.<br><br>
 [Technosylva](https://technosylva.com/products/wildfire-analyst/)<br>
 Technosylva’s Wildfire Analyst™ predicts fire spread and offers risk assessments using weather data and terrain analysis for decision-making in real-time.<br>
 **Novelty:** While Technosylva excels in fire spread prediction, our platform adds real-time data integration, synthetic training environments, and predictive tools that focus on both active fire management and long-term training, offering a broader scope.
