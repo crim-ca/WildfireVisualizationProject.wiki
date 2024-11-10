@@ -77,11 +77,7 @@ Release a full version of the Wildfire Visualization Project. Core features incl
 
 # 4. Deployment:
 
-**(LOUIS CHANGES:)**
-
-Deploy a version of the Wildfire Visualization Project to the cloud using services such as AWS (TBD). Ensure that the software infrastructure can scale as needed to handle high traffic during wildfire emergencies, with cloud auto-scaling configured.
-
-CI/CD -> Docker -> Backend -> DB -> Frontend 
+CI/CD pipeline runs on whenever a change is added to a pull request. This builds and runs the application in a testing environment where the automated tests are run. Once the pull request is merged it is deployed to the main dev branch and an image of the application’s services and interrelated dependencies is pushed to Docker hub.
 
 ## 4.1 Deployment Diagram:
 
