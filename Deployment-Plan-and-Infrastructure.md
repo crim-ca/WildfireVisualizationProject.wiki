@@ -83,6 +83,10 @@ Deploy a version of the Wildfire Visualization Project to the cloud using servic
 
 CI/CD -> Docker -> Backend -> DB -> Frontend 
 
+## Deployment Diagram:
+
+![image](https://github.com/user-attachments/assets/57f97ed1-a036-4555-b449-601cc1da9844)
+
 # 5. Risk Management:
 
 Data Latency: Implement redundancy in data pipelines to ensure continuous real-time data flow from satellites and other data sources.
@@ -90,5 +94,3 @@ Data Latency: Implement redundancy in data pipelines to ensure continuous real-t
 Scalability Concerns: Use auto-scaling features in NX Cloud to ensure seamless scaling during high-traffic periods, especially during wildfire seasons.
 
 Security Threats: Perform regular security audits, including penetration testing, to safeguard sensitive wildfire and resource data.
-
-![image](https://github.com/user-attachments/assets/57f97ed1-a036-4555-b449-601cc1da9844)
