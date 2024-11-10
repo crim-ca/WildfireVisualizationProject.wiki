@@ -64,7 +64,7 @@ Focused on establishing a foundational structure, including the repository organ
     - **Total Hours:** 34 hours
   - **Estimated Cost:** 34 hours x 35.50 $/hour = 1207 $
 
-**Contractor Estimate for Iteration 1: $1,207 USD**
+**Contractor Estimate for Iteration 1: $1,207 CAD**
 
 ---
 
@@ -117,7 +117,7 @@ Delivered the project's infrastructure setup, including both frontend and backen
     - **Total Estimated Hours:** 48 hours
   - **Estimated Cost:** 48 hours * 35.50 $/hour = 1704 $
 
-**Contractor Estimate for Iteration 2: $1,704 USD**
+**Contractor Estimate for Iteration 2: $1,704 CAD**
 
 ---
 
@@ -152,7 +152,7 @@ Advanced the integration efforts, including containerizing services and setting 
   - **Estimated Hours:** 11 points x ~3 hours per point = 33 hours
   - **Estimated Cost:** 33 hours * 35.50 $/hr = 1171.50 $
 
-**Contractor Estimate for Iteration 3: $1,171.50 USD**
+**Contractor Estimate for Iteration 3: $1,171.50 CAD**
 
 ---
 
@@ -202,4 +202,4 @@ Significant progress was made with a focus on refining frontend components. Key 
     - **Total Estimated Hours:** 135 hours
   - **Estimated Cost:** 135 hours * 35.50 $/hr = 4792.50 $
 
-**Contractor Estimate for Iteration 4: $4,792.50 USD**
+**Contractor Estimate for Iteration 4: $4,792.50 CAD**
