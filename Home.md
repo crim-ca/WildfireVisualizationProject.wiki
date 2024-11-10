@@ -17,19 +17,17 @@ Guertin, Xavier - ID: 40213525<br>
 ## Project Description 
 Our proposed project is a Wildfire Visualization Platform aimed at supporting Incident Management Teams (IMTs) in wildfire management and response. The platform is developed in direct response to the 2023 Call for Proposals (CFP) from the Canadian Safety and Security Program (CSSP), with CRIM (Computer Research Institute of Montreal) acting as our external stakeholder, providing technical support and resources. The platform will provide real-time, data-driven insights by consolidating data from multiple sources into a user-friendly interface, enabling faster, informed decision-making. By integrating data from satellite imagery, radar, weather, and topographical maps, the platform will deliver a comprehensive view of wildfire conditions, addressing the specific needs outlined in the CSSP's CFP.
 ## Key Features:
-1. **Real-time Data Integration:** Aggregates live data from satellite, weather, and topographical sources to monitor wildfires and resource availability.
-2. **Predictive Modeling:** Utilizes algorithms to forecast fire behavior based on weather, terrain, and vegetation, helping commanders anticipate fire spread.
-3. **Historical Replay Mode:** Enables analysis of past wildfire events through reconstructed data, useful for both strategy review and training purposes.
-4. **Wildfire Synthetic Environment (W-SE):** A virtual environment for commanders to simulate wildfire scenarios, improving training and operational preparedness.
-5. **Open Architecture for Interoperability:** Ensures compatibility with existing systems used by wildfire agencies, promoting cross-jurisdiction collaboration.
-6. **User-Friendly Interface:** Intuitive design with visual tools like heatmaps and geospatial mapping to allow quick access to critical information.<br><br>
+1. **Predictive Modeling:** Utilizes algorithms to forecast fire behavior based on weather, terrain, and vegetation, helping commanders anticipate fire spread.
+2. **Historical Replay Mode:** Enables analysis of past wildfire events through reconstructed data, useful for both strategy review and training purposes.
+3. **Wildfire Synthetic Environment (W-SE):** A virtual environment for commanders to simulate wildfire scenarios, improving training and operational preparedness.
+4. **Open Architecture for Interoperability:** Ensures compatibility with existing systems used by wildfire agencies, promoting cross-jurisdiction collaboration.
+5. **User-Friendly Interface:** Intuitive design with visual tools like heatmaps and geospatial mapping to allow quick access to critical information.<br><br>
 The platform will be primarily used by IMT commanders to streamline decision-making during wildfire incidents. By integrating multiple data sources into one platform, it will enable faster response times and improve coordination. The platform will also benefit emergency coordinators, geospatial analysts, and field teams, ensuring all stakeholders have access to the same real-time data. Additionally, the Wildfire Synthetic Environment will enhance training, allowing for realistic simulations without real-world risks, ultimately improving preparedness and response capabilities across multiple agencies.
 
 
 
 ## Novelty, innovation, and disruption
 
-* Our platform provides real-time integration of diverse data sources (e.g., satellite, climate, and geographic data) into one coherent interface, offering unparalleled situational awareness.
 * The platform's predictive models and simulations go beyond current wildfire management tools by offering incident commanders automated recommendations for resource allocation and strategic decision-making.
 * The inclusion of a "Wildfire Synthetic Environment" (W-SE) enables realistic training scenarios and "war games," a feature typically used in defense sectors, disrupting traditional wildfire management training practices.
 
