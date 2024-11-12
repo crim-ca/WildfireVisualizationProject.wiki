@@ -6,10 +6,14 @@ This page outlines the planned tasks and goals for Release 2, including all iter
 
 ## Iteration 5: Due Nov 24th
 
-- **[ISSUE TO FOR DIFFERENT ENVIRONMENTS]** – Assigned to: Xavier
-- **[MISSING TESTS (of previous iteration)]**
-- **[REFACTORING FRONTEND (of previous iteration)]** – Assigned to: Yasmine
-- **[E2E TESTS]** – Backlog; Liam expressed interest in handling this
+- **[Configure Multi-Environment Deployment Setup](https://github.com/XavierGuertin/WildfireVisualizationProject/issues/98)** – Assigned to: Xavier
+- **[MISSING TESTS (of previous iteration)](https://github.com/XavierGuertin/WildfireVisualizationProject/issues/99)**
+- **[REFACTORING FRONTEND (of previous iteration)]**
+  - [Add Endpoint Modification Prompt in Settings](https://github.com/XavierGuertin/WildfireVisualizationProject/issues/100)
+  - [Add Load Dataset Button with Loading Screen](https://github.com/XavierGuertin/WildfireVisualizationProject/issues/101)
+  - [Refactor Loading Bar to Show Progressive Loading](https://github.com/XavierGuertin/WildfireVisualizationProject/issues/102)
+  - [Standardize and Refactor Frontend for Consistent Design and Maintainability](https://github.com/XavierGuertin/WildfireVisualizationProject/issues/103)
+- **[E2E TESTS](https://github.com/XavierGuertin/WildfireVisualizationProject/issues/104)** – Backlog; Liam expressed interest in handling this
 - **[Create connection with Geoserver](https://github.com/XavierGuertin/WildfireVisualizationProject/issues/80)** – Assigned to: Ali & Phil  
   - _Note: Remove MapTiler integration in favor of GeoServer._
 - **[Design the database schema for wildfire and geospatial data](https://github.com/XavierGuertin/WildfireVisualizationProject/issues/41)** – Assigned to: Sam & Phil
@@ -22,7 +26,7 @@ This page outlines the planned tasks and goals for Release 2, including all iter
 
 ## Iteration 6: Due before December 29th
 
-- **[Initialize Database and Dockerize PostgreSQL Instance]** – Assigned to: Louis  
+- **[Initialize Database and Dockerize PostgreSQL Instance](https://github.com/XavierGuertin/WildfireVisualizationProject/issues/79)** – Assigned to: Louis  
   - _Predecessor:_ [Design the database schema for wildfire and geospatial data](https://github.com/XavierGuertin/WildfireVisualizationProject/issues/41)
 - **[Create DataPuller and connect to endpoint](https://github.com/XavierGuertin/WildfireVisualizationProject/issues/82)**  
   - _Predecessor:_ [Design the database schema for wildfire and geospatial data](https://github.com/XavierGuertin/WildfireVisualizationProject/issues/41)
