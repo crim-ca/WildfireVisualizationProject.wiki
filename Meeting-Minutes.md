@@ -10,6 +10,7 @@
 - [Meeting #8: October 27th - 10:00 AM](#meeting-8-october-27th---1000-am)
 - [Meeting #9: November 3rd - 10:00 AM](#meeting-9-november-3rd---1000-am)
 - [Meeting #10: November 8th - 11:00 AM](#meeting-10-november-8th---1100-am)
+- [Meeting #11: November 10th - 10:00 AM](#meeting-11-november-10th---1000-am)
 
 ---
 
@@ -678,5 +679,55 @@ Justin has been working on setting up the unit tests for springboot.
 - Editable JSON in the UI (future consideration).
 - Simulation (prediction of future events).
 - Dynamic rendering options.
+
+---
+
+# Meeting #11: November 10th - 10:00 AM
+
+## Attendance:
+- Yasmine Hilout
+- Ali Fethanat
+- Gabriel Dubois
+- Justin Cheng
+- Kade Keating
+- Sam Song
+- Louis Villemure
+- Phil Di Fratello
+- Xavier Guertin
+- Liam Deglais
+
+## Absent:
+- 
+
+**Note Taker:** Yasmine Hilout
+
+---
+
+### Notes:
+- **Create different environments**
+  - Xavier will look into that.
+
+- **Postmortem of Release 1:**
+  - **Key Accomplishments:**
+    - Overcame challenges by focusing on consistent elements and finalized essential components for the release.
+  - **Challenges:**
+    - Liam emphasized sticking to a single structure, suggesting more consistency in tools.
+    - Improvement needed in planning.
+    - Discussed the necessity of Iterations 5 and 6.
+    - Liam advised maintaining a steady contribution pace with no spikes.
+
+- **Discussion Points:**
+  - Consider switching from MapTiler to GeoServer.
+  - Decision on refactoring:
+    - Do we confirm the use of Tailwind and stylesheets instead of allocating time for Tailwind refactoring?
+    - Plan to move away from styled components.
+    - Decide between refactoring to Tailwind or using CSS sheets.
+
+### Action Items:
+- Film demo.
+- Add iteration notes.
+- Create release documentation for each iteration.
+- Add a Dev Starter Guide to the README.
+- Create issues for the upcoming iterations and share the [Next Release Plan](https://github.com/XavierGuertin/WildfireVisualizationProject/wiki/Release-RoadMaps#release-2-roadmap) with the team.
 
 
