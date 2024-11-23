@@ -730,4 +730,42 @@ Justin has been working on setting up the unit tests for springboot.
 - Add a Dev Starter Guide to the README.
 - Create issues for the upcoming iterations and share the [Next Release Plan](https://github.com/XavierGuertin/WildfireVisualizationProject/wiki/Release-RoadMaps#release-2-roadmap) with the team.
 
+---
 
+# Meeting #12: November 22rd - 10:00 AM
+
+## Attendance:
+- Yasmine Hilout
+- Ali Fethanat
+- Gabriel Dubois
+- Kade Keating
+- Sam Song
+- Louis Villemure
+- Phil Di Fratello
+- Francis Charette-Migneault
+
+## Absent:
+- Justin Cheng
+- Xavier Guertin
+- Liam Deglais
+
+**Note Taker:** Louis Villemure
+
+---
+
+### Notes:
+- We should definitely use PostGIS extension for Postgres
+- For our db, don't use strong mapping given that our dataset is subject to change
+- Sam raised a question regarding Geoserver's role in the backend and its ability to take on multiple requests. Francis mentioned that Geoserver is built for having multiple parallel requests and that we should not worry about it.
+- After the meeting we discussed with Francis that alternatives to Geoserver could be used (which Ali and Phil will be researching more)
+- Sam asked for what can be shown on the metadata sample, Francis responded any info that can help identify what will be displayed (area and dataset variables - this may be relating to datacube extension)
+
+- **STAC**
+  - Compliant with OGC service, except it combines features and assets - additional content to describe geospatial data (humidity, wind speed, etc.). 
+  - Look into using [PgStac](https://stac-utils.github.io/pgstac/pgstac/), which is Postgres schema with functions for storing STAC collections and items in Postgres
+  - He also mentioned a mapping that needs to be done to [datacube](https://github.com/stac-extensions/datacube). This essentially is datacube related metadata that describes their dimensions and variables.
+  - In the demo of STAC colletions from another project Francis is working on at CRIM, he mentioned the stac-browser endpoint that shows a rendering of the datasets.
+
+- **Discussion Points:**
+  - Everyone has to do their due diligence in understanding STAC collections and items
+  - Francis mentioned that a docker image exists for STAC, we have to follow up and ask him exactly what he meant.
