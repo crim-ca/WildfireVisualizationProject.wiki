@@ -770,3 +770,63 @@ Justin has been working on setting up the unit tests for springboot.
 - **Discussion Points:**
   - Everyone has to do their due diligence in understanding STAC collections and items
   - Francis mentioned that a docker image exists for STAC, we have to follow up and ask him exactly what he meant.
+
+
+
+# Meeting #13: November 30th - 11:00 AM
+
+## Attendance:
+- **Present:**
+  - Eden (New member)
+  - Ali Fetanat
+  - Gabriel Dubois
+  - Kade Keating
+  - Louis Villemure
+  - Liam Daigle
+  - Justin Cheng
+  - Philip Frattolillo
+  - Samuel Wong (Scrum Master and note taker)
+- **Absent:**
+  - Yasmine Hilout
+  - Louis Villemure
+  - Xavier Guertin
+
+---
+
+## Notes:
+
+### 1. New Member Introduction
+- Eden has joined the team.
+
+### 2. Justin's Update
+- PR for refactoring the navigation bar has been fixed.
+
+### 3. Sam's Update
+- Worked on the database schema.
+- Moved some issues from iteration 5 were pushed to iteration 6 due to technical difficulties.
+- The `iteration5` Git tag was delayed because work was completed and PRs were raised but did not pass the checks initially.
+
+### 4. Liam's Update
+- Open PR for E2E tests.
+- Mentioned a possible bug with CI as the tests are not running on the pipeline, though they are functional locally.
+
+### 5. Meeting Schedule Changes
+- With Eden joining, the team needs to set a new meeting schedule. A **When2Meet** will be sent out to decide on new times, accommodating the new semester’s schedule.
+
+### 6. CRIM Meeting Adjustments
+- Agreed to push back CRIM meeting times due to exams and the current lack of substantial updates to share.
+
+---
+
+## Action Items:
+- **Sam:** Send out the When2Meet link to finalize the new meeting schedule.
+- **Liam:** Investigate the CI bug preventing E2E tests from running and provide an update.
+- **Team:** Complete the When2Meet survey to ensure everyone’s availability is accounted for.
+
+---
+
+## Next Steps:
+- Focus on wrapping up iteration 6 and ensuring all PRs pass the necessary checks.
+- Prepare for the next CRIM meeting with progress updates post-exams.
+
+**Meeting Adjourned.**
