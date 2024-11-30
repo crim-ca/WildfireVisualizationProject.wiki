@@ -12,6 +12,7 @@
 - [Meeting #10: November 8th - 11:00 AM](#meeting-10-november-8th---1100-am)
 - [Meeting #11: November 10th - 10:00 AM](#meeting-11-november-10th---1000-am)
 - [Meeting #12: November 22nd - 11:00 AM](#meeting-12-november-22nd---1100-am)
+- [Meeting #13: November 30th - 10:00 AM](#meeting-13-november-30th---1000-am)
 
 ---
 
@@ -773,7 +774,7 @@ Justin has been working on setting up the unit tests for springboot.
 
 
 
-# Meeting #13: November 30th - 11:00 AM
+# Meeting #13: November 30th - 10:00 AM
 
 ## Attendance:
 - **Present:**
