@@ -13,6 +13,7 @@
 - [Meeting #11: November 10th - 10:00 AM](#meeting-11-november-10th---1000-am)
 - [Meeting #12: November 22nd - 11:00 AM](#meeting-12-november-22nd---1100-am)
 - [Meeting #13: November 30th - 10:00 AM](#meeting-13-november-30th---1000-am)
+- [Meeting #14: December 20th - 11:00 AM](#meeting-14-december-20th---1100-am)
 
 ---
 
@@ -831,3 +832,32 @@ Justin has been working on setting up the unit tests for springboot.
 - Prepare for the next CRIM meeting with progress updates post-exams.
 
 **Meeting Adjourned.**
+
+# Meeting #14: December 20th - 11:00 AM
+
+### Attendance:
+- Sam
+- Yasmine
+- Gabriel
+- Liam
+- Ali
+- Justin
+- Phil
+- Eden
+- Louis
+
+### Notes:
+- **Release 1 grading**
+- **Rigby said we need logging**
+  - **Issues:**
+    - Deployment still doesn’t work
+      - Sam is going to create an issue for that
+    - Note: we’re not going to use MapTiler.
+- **Create issues for every point lost in the release**
+- **Email Rigby about the structure of the directory**
+  - Because we used Nx, and he didn’t have a specific thing
+  - Or we could do a refactoring issue for the directory.
+- **Update:** Liam mentioned:  
+  - Now we write our functions in the context, and we import them where we want to.
+
+
