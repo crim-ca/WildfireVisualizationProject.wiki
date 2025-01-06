@@ -863,7 +863,7 @@ Justin has been working on setting up the unit tests for springboot.
   - Now we write our functions in the context, and we import them where we want to.
 
 
-# Meeting #15: January 5th - 12:00 PM
+# Meeting #15: January 6th - 12:00 PM
 
 ### Attendance:
 - Sam
