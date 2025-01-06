@@ -14,7 +14,7 @@
 - [Meeting #12: November 22nd - 11:00 AM](#meeting-12-november-22nd---1100-am)
 - [Meeting #13: November 30th - 10:00 AM](#meeting-13-november-30th---1000-am)
 - [Meeting #14: December 20th - 11:00 AM](#meeting-14-december-20th---1100-am)
-- [Meeting #15: January 6th - 12:00 PM](#meeting-14-january-6th---1200-pm)
+- [Meeting #15: January 6th - 12:00 PM](#meeting-15-january-6th---1200-pm)
 
 
 ---
