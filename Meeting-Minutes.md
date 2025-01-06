@@ -14,6 +14,8 @@
 - [Meeting #12: November 22nd - 11:00 AM](#meeting-12-november-22nd---1100-am)
 - [Meeting #13: November 30th - 10:00 AM](#meeting-13-november-30th---1000-am)
 - [Meeting #14: December 20th - 11:00 AM](#meeting-14-december-20th---1100-am)
+- [Meeting #15: January 6th - 12:00 PM](#meeting-14-january-6th---1200-pm)
+
 
 ---
 
@@ -861,3 +863,25 @@ Justin has been working on setting up the unit tests for springboot.
   - Now we write our functions in the context, and we import them where we want to.
 
 
+# Meeting #15: January 5th - 12:00 PM
+
+### Attendance:
+- Sam
+- Gabriel
+- Liam
+- Justin
+- Phil
+- Eden
+- Louis
+
+### Absent:
+- Yasmine Hilout
+- Xavier Guertin
+- Ali Fetanat
+- Kade Keating
+
+### Notes:
+- Set kickoff meeting post break (Wednesday Jan 8th)
+- Still having issues with using PgSTAC, have reached out to Francis and have received a response. However we still a bit confused by his response. More to come in upcoming days.
+- Thibault mentioned that he'll have a real dataset for us to work with by the end of the month. However we will still use Francis's suggested endpoint (https://hirondelle.crim.ca/stac/collections/), which will resemble Thibault's dataset. This means we still need to configure and use PgSTAC. 
+- In terms of geoserver: If a user is offline, then they can only use the default map provided offline with the downloaded datasets
