@@ -2,11 +2,11 @@
 
 - [Meeting #1: September 29th - 10:00 AM](#meeting-1-september-29th---1000-am)
 - [Meeting #2: October 6th - 10:12 AM](#meeting-2-october-6th---1012-am)
-- [Meeting #3 - With Stakeholder: October 7th - 12:00 PM](#meeting-3---with-stakeholder-october-7th---1200-pm)
+- [Meeting #3: October 7th - 12:00 PM - With Stakeholder](#meeting-3---with-stakeholder-october-7th---1200-pm)
 - [Meeting #4: October 7th - 12:30 PM](#meeting-4-october-7th---1230-pm)
 - [Meeting #5: October 13th - 10:00 AM](#meeting-5-october-13th---1000-am)
 - [Meeting #6: October 20th - 10:00 AM](#meeting-6-october-20th---1000-am)
-- [Meeting #7 - With Stakeholder: October 21st - 12:00 PM](#meeting-7---with-stakeholder-october-21st---1200-pm)
+- [Meeting #7: October 21st - 12:00 PM - With Stakeholder](#meeting-7---with-stakeholder-october-21st---1200-pm)
 - [Meeting #8: October 27th - 10:00 AM](#meeting-8-october-27th---1000-am)
 - [Meeting #9: November 3rd - 10:00 AM](#meeting-9-november-3rd---1000-am)
 - [Meeting #10: November 8th - 11:00 AM](#meeting-10-november-8th---1100-am)
