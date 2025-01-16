@@ -488,9 +488,9 @@ Just before the meeting, the stakeholder addressed some of our questions about t
 - Liam Deglais
 - Philip Frattolillo
 - Justin Cheng
+- Xavier Guertin
 
 **Absents:**
-- Xavier Guertin
 - Sam Wong
 
 **Note Taker:** Louis Villemure
@@ -747,11 +747,11 @@ Justin has been working on setting up the unit tests for springboot.
 - Sam Song
 - Louis Villemure
 - Phil Di Fratello
+- Xavier Guertin
 - Francis Charette-Migneault
 
 ## Absent:
 - Justin Cheng
-- Xavier Guertin
 - Liam Deglais
 
 **Note Taker:** Louis Villemure
