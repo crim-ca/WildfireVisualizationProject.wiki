@@ -15,6 +15,8 @@
 - [Meeting #13: November 30th - 10:00 AM](#meeting-13-november-30th---1000-am)
 - [Meeting #14: December 20th - 11:00 AM](#meeting-14-december-20th---1100-am)
 - [Meeting #15: January 6th - 12:00 PM](#meeting-15-january-6th---1200-pm)
+- [Meeting #16: January 19th - 10:30 AM](#meeting-16-january-19th---1030-am)
+
 
 
 ---
@@ -885,3 +887,46 @@ Justin has been working on setting up the unit tests for springboot.
 - Still having issues with using PgSTAC, have reached out to Francis and have received a response. However we still a bit confused by his response. More to come in upcoming days.
 - Thibault mentioned that he'll have a real dataset for us to work with by the end of the month. However we will still use Francis's suggested endpoint (https://hirondelle.crim.ca/stac/collections/), which will resemble Thibault's dataset. This means we still need to configure and use PgSTAC. 
 - In terms of geoserver: If a user is offline, then they can only use the default map provided offline with the downloaded datasets
+
+
+# Meeting #16: January 19th - 10:30 AM
+
+### Attendance:
+#### Present:
+- Sam, 
+- Liam, 
+- Xavier, 
+- Gabriel, 
+- Eden, 
+- Louis, 
+- Yasmine, 
+- Kade
+#### Absent:
+- Phil, 
+- Ali, 
+- Justin
+#### Note Taker: Yasmine
+
+---
+
+### Roundtable Updates:
+- **Sam:** Submitted PR for the installation process, verified functionality locally and with Docker. Available to assist others with challenges.
+- **Liam:** Completed metadata boilerplate but awaits proper records from the stakeholder. Considering using Hirondelle's data as a placeholder.
+- **Louis:** Focused on debugging setup issues, particularly with the `nx serve frontend` command.
+- **Kade:** Spent time understanding the assigned task.
+- **Gabriel:** Resolved tests related to translation introduction and began work on the data converter (DTOs). Looking to offload slide preparation.
+- **Eden:** Preparing to start on the task for saving settings (language and speed preferences).
+- **Yasmine:** Worked on understanding backend setup as a first-time backend contributor. Resolved Docker issues and progressed with Hirondelle's endpoint.
+- **Xavier:** Implemented retrieval of data from Hirondelle, including testing and local implementation.
+
+---
+
+### Discussion Notes:
+- **Metadata Records:** Should the team proceed with Hirondelle's data as a placeholder or wait for records from the stakeholder?
+- **Save Settings Implementation:** Use a JSON file to store user settings (language and speed) in a key-value format for frontend integration.
+
+---
+
+### Action Items:
+- Redistribute tasks for the upcoming presentation.
+- Follow up with the stakeholder to confirm if existing parameters (language, speed) are sufficient or if additional settings are needed.
