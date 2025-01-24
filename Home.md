@@ -12,7 +12,7 @@ Daigle, Liam - ID: 40207583<br>
 Keating, Kade - ID: 40166656<br>
 Cheng, Justin - ID: 40210279<br>
 Guertin, Xavier - ID: 40213525<br>
-Oliel,Eden - ID: 40211989<br>
+Oliel, Eden - ID: 40211989<br>
 
 
 
