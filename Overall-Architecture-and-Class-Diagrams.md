@@ -26,9 +26,9 @@ The following diagram provides a visual representation of the system's overall a
 - **Business Layer**: Manages business logic, data processing, and services.
 - **Data Layer**: Stores and provides access to geospatial and application data.
 
-Below is the architecture diagram that illustrates these layers and the flow of data between them:
+Below is the updated architecture diagram that demonstrates the direct connection between Maptiler, GeoServer and PostgreSQL:
 
-![ArchitectureDiagram drawio](https://github.com/user-attachments/assets/86f6114a-a0ed-401e-b8d8-75c1ba4d6f97)
+![UpdatedArchitectureDiagram2 drawio](https://github.com/user-attachments/assets/f5dc3085-4777-4180-af17-c13c8d4aa92e)
 
 ---
 
