@@ -28,7 +28,7 @@ The following diagram provides a visual representation of the system's overall a
 
 Below is the updated architecture diagram that demonstrates the direct connection between Maptiler, GeoServer and PostgreSQL:
 
-![UpdatedArchitectureDiagram2 drawio](https://github.com/user-attachments/assets/f5dc3085-4777-4180-af17-c13c8d4aa92e)
+![Release2ArchitectureDiagram drawio](https://github.com/user-attachments/assets/21b7b3cb-faf1-4ad9-a0ad-8999185df5d7)
 
 ---
 
