@@ -16,6 +16,7 @@
 - [Meeting #14: December 20th - 11:00 AM](#meeting-14-december-20th---1100-am)
 - [Meeting #15: January 6th - 12:00 PM](#meeting-15-january-6th---1200-pm)
 - [Meeting #16: January 19th - 10:30 AM](#meeting-16-january-19th---1030-am)
+- [Meeting #17: January 19th - 10:30 AM](#meeting-17-january-26th---1030-am)
 
 
 
@@ -930,3 +931,48 @@ Justin has been working on setting up the unit tests for springboot.
 ### Action Items:
 - Redistribute tasks for the upcoming presentation.
 - Follow up with the stakeholder to confirm if existing parameters (language, speed) are sufficient or if additional settings are needed.
+
+
+# Meeting #17: January 26th - 10:30 AM
+
+### Attendance:
+#### Present:
+- Sam, 
+- Liam, 
+- Xavier, 
+- Gabriel, 
+- Eden, 
+- Louis, 
+- Yasmine, 
+- Kade
+- Phil
+- Justin
+#### Absent:
+- Ali
+#### Note Taker: Yasmine
+
+---
+
+### Roundtable Updates:
+- We now have an extra pipeline for the e2e tests
+- Yasmine worked on available datasets, specifically filtering the datasets displayed (by name, date, etc.). She will work on filtering the dataset by region the future.
+- Eden worked on saving the settings. PR is up and waiting for approvals. Saving the settings was done using local storage, will have to be refactored in the future. 
+- Gabriel is working on data converter, will be done in the future. 
+- Justin changed the loading overlay frontend. Will have to then adjust it for displaying relative to the dataset loading.
+- Kade has / is working on the presentation. He will be filming the lightning demo for release 2.
+- Louis worked on loading the dataset. The implementation will be subject to change given that in the future we will be showing a collection of items, which we will show the progression on the map with the synthetic controls.
+- Liam loads the metadata from the backend to the frontend. When a dataset is selected, the dataset is loaded.
+- Phil established the connection to geoserver. Working on reseting map view with Ali.
+- Xavier worked on multiple endpoints for fetching the data from the db. Also worked on the ui for the factory resets. Also the ui for adding endpoints.
+
+---
+
+### Discussion Notes:
+- Held behind by the delay for the dataset.
+- We will have to move away from storing the user settings to local storage, instead store in the db.
+
+---
+
+### Action Items:
+- Many questions for Thibault regarding the new dataset, especially in regards to the synthetic controls and sequential display of the wildfire events.
+- Show Thibauld our progress for backend
