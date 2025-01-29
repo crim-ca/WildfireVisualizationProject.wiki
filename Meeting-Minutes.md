@@ -17,7 +17,7 @@
 - [Meeting #15: January 6th - 12:00 PM](#meeting-15-january-6th---1200-pm)
 - [Meeting #16: January 19th - 10:30 AM](#meeting-16-january-19th---1030-am)
 - [Meeting #17: January 19th - 10:30 AM](#meeting-17-january-26th---1030-am)
-
+- [Meeting #18: January 29th - 8:00 AM - With Stakeholder](#meeting-18-january-29th---800-am---with-stakeholder)
 
 
 ---
@@ -976,3 +976,62 @@ Justin has been working on setting up the unit tests for springboot.
 ### Action Items:
 - Many questions for Thibault regarding the new dataset, especially in regards to the synthetic controls and sequential display of the wildfire events.
 - Show Thibauld our progress for backend
+
+
+# Meeting #18: January 29th - 8:00 AM - With Stakeholder
+
+### Attendance:
+- Louis
+- Sam
+- Justin
+- Phil
+- Gabriel
+- Yasmine
+- Thibeault (Stakeholder)
+
+**Note Taker:** Yasmine
+
+---
+
+### Updates:
+- Presented the updated **Architecture**:
+  - **Removed MapTiler** from the architecture.
+  - Confirmed **use of PgSTAC**.
+  - Reaffirmed **use of the Hirondelle endpoint**.
+
+---
+
+### Instructions & Decisions:
+
+#### **Filters:**
+- **Remove "Latest Added" and "Latest Updated"** from dataset filters.
+
+#### **Dataset Availability:**
+- Stakeholder confirmed that **we will receive the dataset next week**.
+
+#### **Reset vs. Factory Reset:**
+- **Factory Reset**: Deletes **all datasets** and resets application parameters.
+- **Reset**: Only resets **application parameters** but **keeps the endpoint**.
+  - Endpoint is preserved, but **all uploaded data is deleted**.
+
+#### **Settings Panel Adjustments:**
+- **Show the current endpoint** in the settings.
+- To **change the endpoint**, the user must click **Factory Reset**.
+- **Deleting endpoints manually** is an option.
+
+#### **Offline Mode Discussion:**
+- **Clarification needed** on how offline mode will function.
+
+#### **Load Dataset Behavior:**
+- **Clicking "Load Dataset" should trigger everything necessary for offline mode**.
+  - This should **pull all datasets from the collection** when executed.
+
+---
+
+### Action Items:
+- Implement changes to the **filters**.
+- Update the **reset and factory reset functionality** accordingly.
+- Ensure that **settings display the current endpoint**.
+- Follow up on **offline mode implementation details**.
+- **Wait for dataset delivery next week** and prepare for integration.
+
