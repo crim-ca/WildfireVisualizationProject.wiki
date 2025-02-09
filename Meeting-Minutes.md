@@ -18,6 +18,7 @@
 - [Meeting #16: January 19th - 10:30 AM](#meeting-16-january-19th---1030-am)
 - [Meeting #17: January 19th - 10:30 AM](#meeting-17-january-26th---1030-am)
 - [Meeting #18: January 29th - 8:00 AM - With Stakeholder](#meeting-18-january-29th---800-am---with-stakeholder)
+- [Meeting #19: February 9th - 10:30 AM](#meeting-19-february-9th---1030-am)
 
 
 ---
@@ -1035,3 +1036,67 @@ Justin has been working on setting up the unit tests for springboot.
 - Follow up on **offline mode implementation details**.
 - **Wait for dataset delivery next week** and prepare for integration.
 
+
+
+# Meeting #19: February 9th - 10:30 AM
+
+### Attendance:
+#### Present:
+- Justin
+- Eden
+- Louis
+- Sam
+- Xavier
+- Phil
+- Gabriel
+- Yasmine
+
+#### Absent:
+- Kade Keating
+- Ali Fethanat
+
+**Note Taker:** Yasmine Hilout
+
+---
+
+### Roundtable Updates:
+- **Sam:** Fixed bug with OpenLayers + Fixed bugs with GeoServer (turned off cache) + Changed implementation so that a new data layer is added every time + Contacted stakeholder for decision + Helped Xavier.
+- **Xavier:** Completed 5 different stories:  
+  - **Update Configuration Management** #166  
+  - **Saving Application Settings v2** #173  
+  - **Factory Reset Button** #174  
+  - **Settings Button Displays Config File (Non-Editable)** #171  
+  - **Initial Open of the Application Requires a Valid Endpoint (If Config is Empty)** #169  
+  - Also fixed 2 bugs:  
+    - **[Bug]: Factory Reset Does Not Clear Dataset Panel or Polygon** #178  
+    - **[Bug]: Reset Button Should Only Reset Application Parameters** #177  
+- **Phil:** Worked on the same issue as Sam, but Sam resolved it first by mistake. Now working on an issue to load metadata offline. Available to help someone with their issue.
+- **Liam:** Been working on loading STAC model items. Encountered issues as PgSTAC was not initially recognized as the database. Planning to make an endpoint to streamline the process (eliminating the need to load collections manually).
+  - **Suggestion:** Consider changing the database port since multiple team members have encountered this issue.
+- **Louis:** Worked on a bug, but Justin was also working on it simultaneously. Worked with Sam on caching issues with GeoServer. Planning to work on **synthetic controls**, but blocked due to missing dataset.
+- **Justin:** Working on the **loading bar function** to accurately display what is being loaded.
+- **Gabriel:** Has a **draft PR** open for **data converter for STAC data**. Needs review.
+- **Eden:** Has a **PR open for end-to-end (E2E) tests**.
+- **Yasmine:** Needs to call Xavier’s endpoint and sort datasets in the backend using **ID & Name of the collection**.  
+  - TODO/IDEAS: 
+      - Designing it to be **flexible**.  
+      - Working on **sorting datasets based on the region** where the user is.  
+      - Implementing **"Update" button** (similar to "Search in this area" on Google Maps).  
+      - Implementing **buffering** so the system **stops updating** after a zoom/move event ends.
+
+---
+
+### **Updates:**
+- **GeoServer is now mandatory.**
+- **E2E tests will now consider multiple services.**
+- **WFS is no longer used**, making issue **#31 obsolete** since **all saved data will now be STAC data**.
+
+---
+
+### **Decisions:**
+- **Every milestone should include a dedicated issue for E2E tests** to ensure coverage.
+
+---
+
+### **Sprint Plan:**
+- **We closed stagnant open issues that had already been dealt with in other issues.**
