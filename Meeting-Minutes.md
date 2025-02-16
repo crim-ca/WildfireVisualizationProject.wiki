@@ -19,6 +19,7 @@
 - [Meeting #17: January 19th - 10:30 AM](#meeting-17-january-26th---1030-am)
 - [Meeting #18: January 29th - 8:00 AM - With Stakeholder](#meeting-18-january-29th---800-am---with-stakeholder)
 - [Meeting #19: February 9th - 10:30 AM](#meeting-19-february-9th---1030-am)
+- [Meeting #20: February 14th - 9:00 AM](#meeting-20-february-14th---900-am---with-stakeholder)
 
 
 ---
@@ -1100,3 +1101,58 @@ Justin has been working on setting up the unit tests for springboot.
 
 ### **Sprint Plan:**
 - **We closed stagnant open issues that had already been dealt with in other issues.**
+
+
+
+# Meeting #20: February 14th - 9:00 AM - With Stakeholder
+### Attendance:
+#### Present:
+
+- Louis
+- Sam
+- Xavier
+- Phil
+- Gabriel
+
+#### Absent:
+- Kade
+- Ali
+- Justin
+- Eden
+- Yasmine
+- Liam
+
+**Note Taker:** Phil
+
+---
+
+### Updates:
+- Presented changes proposed during the last meeting
+
+---
+
+### Instructions & Decisions:
+
+#### **Offline Maps:**
+- Use a low detail map when offline
+   - One level of zoom is sufficient
+   - Don’t need topographic/satellite layers
+- Can propose a paid map service if we deem it necessary
+
+#### **Dataset Availability:**
+- Stakeholder was unable to provide the dataset due to other obligations
+   - Mentioned that someone should be available to work on it starting on February 24th
+   - We can now expect the dataset in the first week of March
+
+#### **Bugs/Fixes:**
+- The data layer polygon does not get removed on factory reset
+   - Currently need to refresh the page to force the update
+- The architecture diagram should have a connection between GeoServer and OpenLayers and MapTiler should be removed completely
+
+---
+
+### Action Items:
+- Research offline map alternatives and implement full offline functionality
+- Fix the data layer bug
+- Update the architecture diagram
+- Wait for dataset delivery and prepare for integration. 
