@@ -1149,6 +1149,9 @@ Justin has been working on setting up the unit tests for springboot.
    - Currently need to refresh the page to force the update
 - The architecture diagram should have a connection between GeoServer and OpenLayers and MapTiler should be removed completely
 
+#### **Country Names:**
+- Country name labels are in the official language of the country and not English/French
+   - Stakeholder has verified that this is not an issue
 ---
 
 ### Action Items:
