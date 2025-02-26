@@ -20,6 +20,7 @@
 - [Meeting #18: January 29th - 8:00 AM - With Stakeholder](#meeting-18-january-29th---800-am---with-stakeholder)
 - [Meeting #19: February 9th - 10:30 AM](#meeting-19-february-9th---1030-am)
 - [Meeting #20: February 14th - 9:00 AM](#meeting-20-february-14th---900-am---with-stakeholder)
+- [Meeting #21: February 26th - 8:30 AM](#meeting-21-february-26th---830-am---with-stakeholder)
 
 
 ---
@@ -1157,5 +1158,53 @@ Justin has been working on setting up the unit tests for springboot.
 ### Action Items:
 - Research offline map alternatives and implement full offline functionality
 - Fix the data layer bug
+- Update the architecture diagram
+- Wait for dataset delivery and prepare for integration. 
+
+
+
+# Meeting #21: February 26th - 8:30 AM - With Stakeholder
+### Attendance:
+#### Present:
+
+- Louis
+- Yasmine
+- Liam
+- Phil
+- Gabriel
+- Yasmine
+
+#### Absent:
+- Ali
+- Justin
+- Eden
+- Xavier
+- Sam
+
+**Note Taker:** Louis
+
+---
+
+### Updates:
+- Presented changes proposed during the last meeting
+
+---
+
+### Instructions & Decisions:
+
+#### **Dataset Availability:**
+- The data is currently on hirondelle, they are having problems with the script:
+   - The Stac descriptor does not have the correct path - minor bug on their side that should be solved by today
+- We should expect the working script and datasets latest by Friday (February 28th)
+- Thibault mentioned that the notebook script sent in the past (November / December) can still be used as reference.
+
+#### **Next Step**
+- Once timeline is implemented, showing the progression of wildfire events, user feedback will be key.
+- We will then work on implementing the respective features based on the comments.
+
+---
+
+### Action Items:
+- Research and begin to implement the timeline for showing the progression of wildfire events (last major feature to implement)
 - Update the architecture diagram
 - Wait for dataset delivery and prepare for integration. 
