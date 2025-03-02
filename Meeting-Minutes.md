@@ -21,6 +21,7 @@
 - [Meeting #19: February 9th - 10:30 AM](#meeting-19-february-9th---1030-am)
 - [Meeting #20: February 14th - 9:00 AM](#meeting-20-february-14th---900-am---with-stakeholder)
 - [Meeting #21: February 26th - 8:30 AM](#meeting-21-february-26th---830-am---with-stakeholder)
+- [Meeting #22: March 2nd - 10:00 AM](#meeting-22-march-2nd---1000-am)
 
 
 ---
@@ -1208,3 +1209,87 @@ Justin has been working on setting up the unit tests for springboot.
 - Research and begin to implement the timeline for showing the progression of wildfire events (last major feature to implement)
 - Update the architecture diagram
 - Wait for dataset delivery and prepare for integration. 
+
+---
+
+# Meeting #22: March 2nd - 10:00 AM
+
+### Attendance:
+#### Present:
+- Eden
+- Ali
+- Gabriel
+- Justin
+- Louis
+- Liam
+- Phil
+- Sam
+- Yasmine
+- Xavier
+
+#### Absent:
+- Kade
+
+**Note Taker:** Yasmine Hilout
+
+---
+
+### Notes:
+- **Assist Tuesday 8:15 PM**
+- **Plan Issues for each comment we had.**
+
+---
+
+### Roundtable Updates:
+
+- **Yasmine:** Worked on the toggle for filtering datasets by region.
+- **Eden:** No issues yet.
+- **Ali:** No major updates.
+- **Gabriel:** Worked on refining data models.
+- **Louis:** Collaborating with Gabriel to distribute work effectively.
+  - Worked on loading datasets on the map for Release 2.
+  - Need to adapt it to what was received on Wednesday and figure out how to display datasets sequentially.
+  - Considering two options:
+    1. Load an entire collection on GeoServer and iterate through timestamps.
+    2. Load datasets one by one.
+  - **Issue #207:** [Loading Dataset on Map](https://github.com/XavierGuertin/WildfireVisualizationProject/issues/207)
+- **Justin:** Worked on dataset loading.
+- **Phil:** Implemented offline indicator—now included in the code!
+- **Liam:** Organized work according to the new professor's feedback.
+- **Sam:** 
+  - Completed offline feature and merged it.
+  - Updated CI/CD pipeline to accommodate new services.
+  - Fixed a bug and added resource limitations + health checks in `docker-compose`.
+  - Added a temporary service in `docker-compose` to check if a file is present.
+- **Xavier:** 
+  - Addressed feedback issues.
+  - Performed refactoring tasks.
+
+---
+
+### Discussion Points:
+
+- **Plan Meeting with Rigby on March 4th.**
+- **Handling New Dataset Collections:**
+  - New dataset collections like `"Montreal_2023"` and `"NewYork_"` contain multiple items.
+  - Need to add a **confirmation step** when clicking on any dataset in "Load Dataset" under Metadata.
+  - **Issue #175:** [Confirm Selection of Dataset Collections](https://github.com/XavierGuertin/WildfireVisualizationProject/issues/175)
+
+---
+
+### Action Items:
+
+- **Ask Languillat** what he wants us to do with the additional metadata fields (windspeed, humidity, etc.).  
+  - **Next meeting: Wednesday, March 12th, 2025.**
+
+- **Create Issues:**
+  - **(Xavier)** Ensure we properly fetch data for new endpoints.
+  - **(Security Concern)** No security strategy is currently defined in the wiki. Create an issue to address this.
+  - **(Performance Enhancements)**
+    - `React.memo` could be used to optimize frontend components.
+    - Reduce redundant frontend API calls by implementing `react-query` for caching.
+  - **(Error Handling Improvements)**
+    - Minimal use of `try-catch` in the codebase.
+    - Create an exception handling utility, especially for the backend using `@ControllerAdvice`.
+  - **(Unit Tests for Services)**
+    - Await Rigby's input before implementing.
