@@ -22,6 +22,8 @@
 - [Meeting #20: February 14th - 9:00 AM](#meeting-20-february-14th---900-am---with-stakeholder)
 - [Meeting #21: February 26th - 8:30 AM](#meeting-21-february-26th---830-am---with-stakeholder)
 - [Meeting #22: March 2nd - 10:00 AM](#meeting-22-march-2nd---1000-am)
+- [Meeting #23: March 3rd - 8:15 PM - Rigby Meeting](#meeting-23-march-3rd---815-pm---rigby-meeting)
+- [Meeting #24: March 3rd - 8:35 PM - Team Meeting](#meeting-24-march-3rd---835-pm---team-meeting)
 
 
 ---
@@ -1293,3 +1295,62 @@ Justin has been working on setting up the unit tests for springboot.
     - Create an exception handling utility, especially for the backend using `@ControllerAdvice`.
   - **(Unit Tests for Services)**
     - Await Rigby's input before implementing.
+
+---
+
+# Meeting #23: March 3rd - 8:15 PM - Rigby Meeting
+
+### Attendance:
+- Gabriel
+- Xavier
+- Sam
+- Yasmine
+- Louis
+
+### Notes:
+- **Squash Commits**: Rigby repeatedly mentioned that we had **70 commits** and insisted that we should **not** squash them.
+- **Feedback on Progress**:
+  - Claimed we had **nothing substantial**, stating that **reset, filter, and other functions are minor**.
+  - Mentioned that we **lacked software engineering** and there were **no algorithms implemented**.
+
+---
+
+# Meeting #24: March 3rd - 8:35 PM - Team Meeting
+
+### Attendance:
+- Gabriel
+- Xavier
+- Sam
+- Yasmine
+- Louis
+- Justin
+
+### Action Items:
+- **Refine Everything**: Review all functionalities and ensure they add substantial value.
+- **Visualize Objects on Map**: Improve dataset display and visual representation.
+- **Remove Squash & Merge Policy**: Adjust the Git workflow based on feedback.
+- **Explore Cache Manager Implementation**: Investigate potential benefits for performance.
+- **Identify Key User Benefits**: Consider additional features that significantly improve user experience.
+- **Analyze Wind Data**:
+  - Wind direction and speed.
+  - Humidity and wind force.
+  - Evaluate current usage and determine optimization strategies.
+- **Refactor Codebase**:
+  - Implement **DTO usage** for improved backend structure.
+
+### Additional Action Points After Rigby's Meeting:
+- **Backend Consolidation**:
+  - Ensure **data loads correctly**.
+  - Data should be separated into two collections:
+    1. **Datasets** (with `project_id`).
+    2. **Items associated with datasets**, retrieved via `project_id`.
+- **Full Project Refactor**:
+  - Identify and remove **duplicated or outdated functions**.
+  - **Review and document** all functions to ensure clarity.
+  - **Ask for clarification** when uncertain about functionality.
+- **DockerHub Rollout for CRIM**:
+  - Deploy a **proper Docker image** for testing.
+  - **Get CRIM’s feedback** once the simulation is finalized.
+
+### Goal:
+- **Demo for Rigby scheduled for Friday, March 7th**.
