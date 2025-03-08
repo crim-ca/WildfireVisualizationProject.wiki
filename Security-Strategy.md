@@ -1,12 +1,12 @@
 ## Authentication & Authorization
 **Requirement:** No user authentication or authorization is required <br/>
-**Reason:** The application is accessible to all users <br/><br/>
-![CRIMSystemRequirements_Login](https://github.com/user-attachments/assets/936a35c8-6cef-411d-846f-63d04af0bf38)
+**Reason:** The application is accessible to all users <br/>
+> ![CRIMSystemRequirements_Login](https://github.com/user-attachments/assets/936a35c8-6cef-411d-846f-63d04af0bf38)
 
 ## Data Protection & Privacy
 **Requirement:** No data protection or privacy measures are required <br/>
-**Reason:** The stakeholder has not identified sensitive data or privacy concerns <br/><br/>
-![CRIMSystemRequirements_Security](https://github.com/user-attachments/assets/78778c88-b263-469c-a310-4551dbd99a1b)
+**Reason:** The stakeholder has not identified sensitive data or privacy concerns <br/>
+> ![CRIMSystemRequirements_Security](https://github.com/user-attachments/assets/78778c88-b263-469c-a310-4551dbd99a1b)
 
 ## Security Risks & Mitigation
 Although the system does not handle authentication or sensitive data, the following risks have been identified and mitigated:
