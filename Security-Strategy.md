@@ -1,8 +1,10 @@
 ## Authentication & Authorization
+No user authentication/authorization <br/>
 Our stakeholder does **not** require authentication/authorization, our application will be available to **all** users. <br/>
 ![CRIMSystemRequirements_Login](https://github.com/user-attachments/assets/936a35c8-6cef-411d-846f-63d04af0bf38)
 
 ## Data Protection & Privacy
+No data protection/privacy <br/>
 Our stakeholder does **not** require data privacy. <br/>
 ![CRIMSystemRequirements_Security](https://github.com/user-attachments/assets/78778c88-b263-469c-a310-4551dbd99a1b)
 
@@ -18,8 +20,6 @@ Although the system does not manage user authentication or sensitive data, the f
 ## Code & Dependency Management
 Regular security audits will be conducted on third-party dependencies (ex.GitHub Dependabot).
 
-## Compliance & Regulatory Considerations
-GDPR(General Data Protection Regulation) compliance is not required since the application does not process personal data.
 
 
 [System Requirements Document - Wildfire Visualization Platform.docx.pdf](https://github.com/user-attachments/files/19140718/System.Requirements.Document.-.Wildfire.Visualization.Platform.docx.pdf)
