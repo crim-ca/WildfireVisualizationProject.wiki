@@ -1,15 +1,15 @@
 ## Authentication & Authorization
-Our stakeholder does **not** require authentication/authorization, our application will be available to **all** users. <br/>
-(No user authentication/authorization) <br/>
+**Requirement:** No user authentication or authorization is required <br/>
+**Reason:** The application is accessible to all users <br/><br/>
 ![CRIMSystemRequirements_Login](https://github.com/user-attachments/assets/936a35c8-6cef-411d-846f-63d04af0bf38)
 
 ## Data Protection & Privacy
-Our stakeholder does **not** require data privacy. <br/>
-(No data protection/privacy) <br/>
+**Requirement:** No data protection or privacy measures are required <br/>
+**Reason:** The stakeholder has not identified sensitive data or privacy concerns <br/><br/>
 ![CRIMSystemRequirements_Security](https://github.com/user-attachments/assets/78778c88-b263-469c-a310-4551dbd99a1b)
 
 ## Security Risks & Mitigation
-Although the system does not manage user authentication or sensitive data, the following risks have been considered:
+Although the system does not handle authentication or sensitive data, the following risks have been identified and mitigated:
 * **Stale/Corrupt Cached Data**:
   > * If cached data becomes outdated or corrupted, users might see incorrect wildfire data
   > * **Mitigation:** Implement cache expiration rules and validation timestamps
