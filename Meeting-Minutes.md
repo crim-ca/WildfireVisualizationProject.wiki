@@ -1354,3 +1354,44 @@ Justin has been working on setting up the unit tests for springboot.
 
 ### Goal:
 - **Demo for Rigby scheduled for Friday, March 7th**.
+
+---
+
+# Meeting #25: March 9th - 8:50 PM - Team Meeting
+
+### Attendance:
+- Eden
+- Gabriel
+- Sam
+- Yasmine
+- Louis
+- Justin
+- Liam
+- Ali
+- Phil
+
+**Note Taker:** Gabriel
+### Roundtable Updates:
+- **Sam**: Deployment is now fully working, but Docker consumes a lot of memory. Will look for best solutions. Will create a bug for environment variables not being detected.
+- **Eden**: Available for help on new features
+- **Gabriel**: Created exception handling utility and helped on the fetching of the items.
+- **Yasmine**: Worked on the loaded tag for the datasets
+- **Louis**: Worked on the timeline animation. 
+- **Justin**: Worked on a bug. 
+- **Liam**: Created the email to send over the information and documented Backend to improve navigating and dev speed. Helping Louis with OpenLayer.
+- **Ali**: 
+- **Phil**: Doing refactoring for the map context. Reworking offline mode to make it a toggle button. Just need more testing but is on a good way.
+### Action Items:
+- Some actions have to be taken on the dataset list concerning the states
+- Improve the quality of the codebase. Some ways of doing things are deprecated, so we should refactor it.
+- Work on the documentation. Add some links to the ReadME so that access to the wiki is easily accessible. Help the graders grade basically.
+- Put some time into looking at the poster required for the presentation.
+- Assign people to issues
+- Make sure that environment variable bug is FIXED for the meeting with Thibault, as we will ask him to give us feedback.
+
+### Concerns:
+- Is there a way to stress test the application?
+	- Will tackle it when it arrives
+	- Probably fetch in multiple shots
+- When we look on stac browser for instance, we can see 30 items, but we effectively pull 10
+- Create an improvement for date filter
