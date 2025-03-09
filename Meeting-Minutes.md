@@ -1381,6 +1381,7 @@ Justin has been working on setting up the unit tests for springboot.
 - **Liam**: Created the email to send over the information and documented Backend to improve navigating and dev speed. Helping Louis with OpenLayer.
 - **Ali**: Took on another task related to making metadata scrollable. Almost done with that soon
 - **Phil**: Doing refactoring for the map context. Reworking offline mode to make it a toggle button. Just need more testing but is on a good way.
+- **Kade**: Worked on security strategy and began work on poster.
 ### Action Items:
 - Some actions have to be taken on the dataset list concerning the states
 - Improve the quality of the codebase. Some ways of doing things are deprecated, so we should refactor it.
