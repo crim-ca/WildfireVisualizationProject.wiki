@@ -93,5 +93,40 @@ The following mockup images illustrate these UI enhancements:
 
 ---
 
-Feel free to add comments or suggestions in this section or create an issue in the repository to provide feedback on the recent updates.
+### UI Updates – Weather Assets on Timestamp Slider
+
+The following mock-ups illustrate the updated behavior and flow for accessing **Weather Assets** via the **timestamp slider**:
+
+1. **Default View (Normal State)**  
+Initial timestamp slider view with no interaction.  
+![Image](https://github.com/user-attachments/assets/516e2635-3586-4a75-8077-7497a9094135)
+
+2. **On Hover**  
+Hovering over the timestamp slider reveals a new interaction element.  
+![Image](https://github.com/user-attachments/assets/120e7a22-5535-49da-801a-f2d5e22598e0)
+
+3. **"Load Weather Assets" Button Appears**  
+A button becomes visible to allow users to load weather data.  
+![Image](https://github.com/user-attachments/assets/17a19744-8674-4967-a2e1-d4f0ebf3c7b3)
+
+4. **User Clicks "Load Weather Assets" Button**  
+Initiates the weather asset loading process.  
+![Image](https://github.com/user-attachments/assets/77f66754-b463-4d67-a71f-3e43c54f332f)
+
+5. **Loading State (Weather Assets)**  
+Visual feedback while weather data is being fetched.  
+![Image](https://github.com/user-attachments/assets/bc45426e-6c9e-4a0a-acd4-54ba1fcef022)
+
+6. **Weather Assets Begin to Appear**  
+Initial weather asset layers start populating on the map.  
+![Image](https://github.com/user-attachments/assets/ef59d660-6508-46c7-a7f7-895f4bb75d55)
+
+7. **Weather Assets Fully Loaded**  
+All weather assets for the selected timestamp are now visible.  
+![Image](https://github.com/user-attachments/assets/a0451e06-4d55-4054-a700-a21b0447194c)
+
+8. **User Clicks on a Weather Asset — Asset Appears in the Layer Panel**  
+Selected asset is added to the active layer list for user interaction.  
+![Image](https://github.com/user-attachments/assets/b3c3b58e-2d74-45e9-8746-9ce5a1ee6b3c)
+
 
