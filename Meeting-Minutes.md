@@ -1357,7 +1357,7 @@ Justin has been working on setting up the unit tests for springboot.
 
 ---
 
-# Meeting #25: March 9th - 8:50 PM - Team Meeting
+# Meeting #25: March 9th - 10:30 AM - Team Meeting
 
 ### Attendance:
 - Eden
