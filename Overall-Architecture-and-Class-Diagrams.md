@@ -1,11 +1,3 @@
-Show us the layers in your system and your domain classes. You can also include individual class diagrams in your stories on GitHub
-Put in your highlevel arch diagram (ie the major components)
-
-For all existing arch diagrams, please only describe changes in your arch
-
-
-
-
 # Software Architecture Proposition
 
 ## Abstract
@@ -53,13 +45,10 @@ The following diagrams represent the key workflows of the wildfire visualization
 
 ---
 
-## 3. Domain Model Diagram
-<img src="https://github.com/user-attachments/assets/d24debcb-26d4-43e7-8856-3276c8444d47" width="400"/>
 
+## 3. Key Architecture Components
 
-## 4. Key Architecture Components
-
-### 4.1 Frontend-Backend Interaction
+### 3.1 Frontend-Backend Interaction
 The frontend (built with Angular) will communicate with the backend (Spring Boot) via RESTful APIs. The frontend will send HTTP requests to the backend to retrieve or process data, and the backend will return data in JSON format.
 
 ### Example Interaction Flow:
@@ -69,23 +58,23 @@ The frontend (built with Angular) will communicate with the backend (Spring Boot
 4. The backend returns the processed data in JSON format.
 5. The frontend renders the data on the map, displaying wildfire events, weather conditions, and other relevant information.
 
-### 4.2 Key Frontend Components:
+### 3.2 Key Frontend Components:
 - **Map Component**: Displays interactive maps with wildfire and weather data.
 - **Data Visualization Component**: Renders graphs, charts, and filters for analyzing the data.
 - **User Interaction Component**: Allows users to filter and interact with the data (e.g., zoom, filter by time).
 
-### 4.3 Key Backend Components:
+### 3.3 Key Backend Components:
 - **Controller Layer**: Defines the API endpoints (e.g., `/api/wildfires`, `/api/weather`).
 - **Service Layer**: Implements business logic, including data fusion, processing, and validation.
 - **Repository Layer**: Manages database queries and local data storage.
 
-### 4.4 Domain Diagram:
+### 3.4 Domain Diagram:
 ![image](https://github.com/user-attachments/assets/4752e2b0-9f55-472c-a243-cd403acde9c5)
 
 
 ---
 
-## 5. Data Flow
+## 4. Data Flow
 
 ### Data Fusion
 The backend will be responsible for merging multiple datasets (wildfire, geographic, meteorological) into a coherent dataset for visualization.
@@ -95,14 +84,14 @@ To improve performance, the backend will implement caching mechanisms to store f
 
 ---
 
-## 6. Future Considerations
+## 5. Future Considerations
 This architecture is flexible to future enhancements, including:
 - **Simulation of Wildfire Data**: For training and predictive modeling.
 - **Communication Protocols**: To integrate with emergency response teams and government jurisdictions.
 
 ---
 
-## 7. Conclusion
+## 6. Conclusion
 This software architecture proposition provides a robust, scalable, and maintainable foundation for building the wildfire visualization platform. By leveraging modern frameworks like Angular and Spring Boot, combined with best practices in CI/CD and containerization, the platform will meet current visualization needs and be adaptable to future features.
 
 **Note**: Class diagrams and other specific components will be added soon, once the final work package is received from the stakeholders.
