@@ -1,22 +1,22 @@
-
 # Wildfire Visualization Platform API Documentation
 
 ## 1. Introduction
-This document provides an overview of the API endpoints and interactions for the Wildfire Visualization Platform. The platform enables users to access historical wildfire data, visualize map layers, and save configuration settings. It is designed to support effective communication between the frontend and backend, enabling data retrieval, visualization, and configuration management.
+This document provides an overview of the API endpoints and interactions for the Wildfire Visualization Platform. The platform enables users to access historical wildfire data, visualize map layers, and save configuration settings. It is designed to support effective communication between the frontend and backend, enabling data retrieval, visualization, and configuration management.  
+**Note:** All endpoints are prefixed with `/api/`.
 
 ## 2. API Overview
-The API allows the frontend to communicate with the backend for data retrieval, configuration, and visualization, supporting a dynamic and interactive user experience.
+The API allows the frontend to communicate with the backend for data retrieval, configuration, and visualization, supporting a dynamic and interactive user experience. In our codebase, the terms "collections" and "datasets" are used interchangeably. In this documentation, we will refer to them as datasets.
 
 ## 3. API Endpoints
 
 ### 3.1 Configuration Management
 
-- **`GET /config`**
+- **`GET /api/config`**
   - **Purpose**: Retrieve saved configuration settings for the application.
   - **Response**: Returns a JSON object with the current configuration settings.
   - **Use Case**: Initializes the frontend with the user’s preferences and settings upon loading the application.
 
-- **`POST /config`**
+- **`POST /api/config`**
   - **Purpose**: Save or update configuration settings to persist user preferences.
   - **Request Body**: JSON object containing configuration details.
     ```json
@@ -35,41 +35,74 @@ The API allows the frontend to communicate with the backend for data retrieval, 
     ```
   - **Use Case**: Allows the user to save preferences, ensuring configurations persist across sessions.
 
-### 3.2 Dataset Management
+### 3.2 Dataset (Collection) Management
 
-- **`GET /datasets`**
-  - **Purpose**: Lists available datasets with metadata (e.g., dataset name, description).
+- **`GET /api/get-collections`**
+  - **Purpose**: List available datasets (collections) with metadata (e.g., name, description). Supports optional filtering by bounding box.
   - **Response**: Returns metadata for each dataset.
-  - **Use Case**: Enables the user to browse and select datasets without loading full data details.
+  - **Use Case**: Enables users to browse and select datasets without loading full data details.
 
-- **`GET /datasets/{dataset_id}`**
-  - **Purpose**: Retrieve full details for a specified dataset.
-  - **Use Case**: Used when a user selects a specific dataset to explore or visualize in detail.
+- **`GET /api/get-collections-by-name`**
+  - **Purpose**: Retrieve datasets sorted by name. Accepts optional query parameters such as `bbox` and `sortDirection` (default 'asc').
+  - **Use Case**: Allows users to view collections sorted alphabetically.
 
-### 3.3 Data Visualization and Time Navigation
+- **`GET /api/get-collections-by-date`**
+  - **Purpose**: Retrieve datasets sorted by date. Accepts optional query parameters such as `bbox` and `sortDirection` (default 'asc').
+  - **Use Case**: Allows users to view collections sorted by date.
 
-- **`GET /datasets/{dataset_id}/events`**
-  - **Purpose**: Lists events within the selected dataset.
-  - **Response**: Returns metadata for each event (e.g., timestamps, event descriptions).
-  - **Use Case**: Supports time navigation in the frontend, allowing users to view available events for selected datasets.
+- **`GET /api/metadata/{collectionId}`**
+  - **Purpose**: Retrieve detailed metadata for a specific dataset.
+  - **Use Case**: Used when a user selects a dataset to explore or visualize in detail.
 
-- **`GET /datasets/{dataset_id}/events/{event_id}`**
-  - **Purpose**: Retrieve data for a specific event within a dataset.
-  - **Use Case**: Used for visualizing a particular time point within a dataset on the map.
+- **`GET /api/fetch-collections-items/{collectionId}`**
+  - **Purpose**: Fetch items (e.g., STAC items) for a given dataset.
+  - **Use Case**: Retrieves detailed data associated with a dataset.
 
-### 3.4 Map Layer Management
+- **`GET /api/fetch-progress/{collectionId}`**
+  - **Purpose**: Provide the current progress of data fetching or processing for a dataset.
+  - **Response**: JSON object with `collectionId` and progress percentage.
+  - **Use Case**: Displays a progress bar during data processing.
 
-- **`GET /layers/{dataset_id}/{event_id}`**
-  - **Purpose**: Fetches specific map layer data for a dataset event.
-  - **Query Parameters**: `layer_type` specifies the type of layer (e.g., "fire perimeter").
-  - **Use Case**: Enables the user to toggle between different layers (e.g., fire perimeters, satellite imagery) for enhanced visualization.
+- **`GET /api/fetch-items-timestamps`**
+  - **Purpose**: Retrieve an array of timestamps for items in datasets.
+  - **Use Case**: Supports time navigation on the frontend.
 
-### 3.5 Progress and Download Status
+- **`GET /api/get-item/{itemId}`**
+  - **Purpose**: Retrieve details for a specific item.
+  - **Use Case**: Displays item-level details on the frontend.
 
-- **`GET /progress/{dataset_id}`**
-  - **Purpose**: Provides the current status of data download or processing.
-  - **Response**: JSON with `percentage_complete`.
-  - **Use Case**: Displays a progress bar in the frontend during data download or processing.
+- **`GET /api/verify-collections`**
+  - **Purpose**: Verify if a given endpoint contains datasets.
+  - **Use Case**: Checks data validity before fetching collections.
+
+- **`GET /api/fetch-collections`**
+  - **Purpose**: Fetch collections from an external endpoint.
+  - **Use Case**: Used for integrating external data sources.
+
+- **`GET /api/reset-collections`**
+  - **Purpose**: Reset the collections stored in the backend.
+  - **Use Case**: Clears outdated datasets.
+
+- **`GET /api/reset-items`**
+  - **Purpose**: Reset items stored in the backend.
+  - **Use Case**: Clears item-level data.
+
+### 3.3 Map Layer and Datalayer Management
+
+- **`GET /api/set-datalayer-geometry/{collectionId}`**
+  - **Purpose**: Set the geometry for a datalayer view of a dataset.
+  - **Use Case**: Updates the map layer based on dataset geometry.
+
+- **`GET /api/reset-datalayer-view`**
+  - **Purpose**: Reset the datalayer view to default settings.
+  - **Use Case**: Clears custom datalayer configurations.
+
+### 3.4 Connectivity and Verification
+
+- **`GET /api/verify-internet-connection`**
+  - **Purpose**: Verify the internet connection for a given endpoint.
+  - **Query Parameter**: `endpointUrl`
+  - **Use Case**: Checks connectivity before performing further actions.
 
 ## 4. API Usage Examples
 
@@ -93,16 +126,18 @@ GET /datasets Response:
 
 ## 5. Technical Considerations
 
-- **ID Precision**: Each dataset and event has a unique identifier. Precision is critical because `dataset_id` helps select the dataset, while `event_id` allows users to choose specific time points within a dataset for visualization.
-- **Layer Types**: The `layer_type` query parameter allows users to choose different map layers (e.g., "fire perimeter"), supporting customizable visualization options.
+- Endpoint Prefix: All endpoints are prefixed with ```/api/``` to differentiate API calls from other routes.
+- Terminology: The terms “collections” and “datasets” are used interchangeably.
+- Response Formats: Endpoints generally return JSON objects. In case of errors, a JSON object with an ```"error"``` key is returned.
+- Query Parameters: Some endpoints support query parameters (e.g., ```bbox```, ```sortDirection```, ```endpointUrl```) to enable filtering, sorting, or verification.
 
 ## 6. Requirements Fulfillment
 This API structure aligns with the System Requirements Document, meeting the following key requirements:
-- **Configuration Persistence**: Ensures user settings persist through the `GET /config` and `POST /config` endpoints.
-- **Dataset and Event Management**: Provides endpoints for listing and accessing specific datasets and events.
-- **Map Layer Management**: Allows for flexible map layer selection and toggling, enhancing the user’s data visualization experience.
-- **Real-Time Progress**: Displays progress during data download or processing via the `GET /progress/{dataset_id}` endpoint.
 
+- Configuration Persistence: Ensures user settings persist through the ```GET /api/config``` and ```POST /api/config``` endpoints.
+- Dataset and Event Management: Provides endpoints for listing and accessing specific datasets (collections) and their items.
+- Map Layer Management: Allows for flexible map layer selection and toggling, enhancing the user’s data visualization experience.
+- Real-Time Progress and Verification: Supports monitoring of data processing via ```GET /api/fetch-progress/{collectionId}``` and verifies connectivity with ```GET /api/verify-internet-connection```.
 ---
 
 This report serves as a complete overview of the API structure, with all endpoints described to support the frontend-backend interaction required for the wildfire visualization platform. Each endpoint is designed to optimize performance, maintain flexibility, and provide a comprehensive user experience.
