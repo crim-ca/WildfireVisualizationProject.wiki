@@ -69,7 +69,7 @@ The frontend (built with Angular) will communicate with the backend (Spring Boot
 - **Repository Layer**: Manages database queries and local data storage.
 
 ### 3.4 Domain Diagram:
-![image](https://github.com/user-attachments/assets/4752e2b0-9f55-472c-a243-cd403acde9c5)
+![Domain_Diagram drawio](https://github.com/user-attachments/assets/af25d181-c01d-4347-b4d2-98ff4d1a3354)
 
 
 ---
