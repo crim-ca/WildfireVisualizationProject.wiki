@@ -20,6 +20,7 @@ We will use naming conventions as provided in the [code conventions of Java.](ht
   - `chore/`: for maintenance
   - `hotfix/`: for urgent fixes
   - `test/`: for test changes
+  - `refactor/`: for code refactoring
 
 #### **Example**:
 
