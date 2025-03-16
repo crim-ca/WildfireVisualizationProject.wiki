@@ -1,15 +1,17 @@
 # Postmortem Report
 
 ## Table of Contents
-1. Iteration 1 Summary (Due Sept 29th)
-2. Iteration 2 Summary (Due Oct 13th)
-3. Iteration 3 Summary (Due Oct 27th)
-4. Iteration 4 Summary [Release 1] (Due Nov 10th)
-5. Iteration 5 Summary (Due Nov 24th)
-6. Iteration 6 Summary (Due Dec 29th)
-7. Iteration 7 Summary (Due Jan 12th)
-8. Iteration 8 Summary [Release 2] (Due Jan 26th)
-
+1. [Iteration 1 Summary (Due Sept 29th)](#iteration-1-summary-due-sept-29th)
+2. [Iteration 2 Summary (Due Oct 13th)](#iteration-2-summary-due-oct-13th)
+3. [Iteration 3 Summary (Due Oct 27th)](#iteration-3-summary-due-oct-27th)
+4. [Iteration 4 Summary [Release 1] (Due Nov 10th)](#iteration-4-summary-release-1-due-nov-10th)
+5. [Iteration 5 Summary (Due Nov 24th)](#iteration-5-summary-due-nov-24th)
+6. [Iteration 6 Summary (Due Dec 29th)](#iteration-6-summary-due-dec-29th)
+7. [Iteration 7 Summary (Due Jan 12th)](#iteration-7-summary-due-jan-12th)
+8. [Iteration 8 Summary [Release 2] (Due Jan 26th)](#iteration-8-summary-release-2-due-jan-26th)
+9. [Iteration 9 Summary (Due Feb 9th)](#iteration-9-summary-due-feb-9th)
+10. [Iteration 10 Summary (Due Feb 23th)](#iteration-10-summary-due-feb-23th)
+11. [Iteration 11 Summary (Due Mar 8th)](#iteration-11-summary-due-mar-8th)
 ---
 
 ## Iteration 1 Summary (Due Sept 29th)
@@ -168,3 +170,61 @@ This iteration focused on delivering a fully functional system for Release 2. Th
 - Collect stakeholder feedback on Release 2.
 - Plan for future iterations to enhance functionality and address any remaining issues.
 
+---
+
+## Iteration 9 Summary (Due Feb 9th)
+
+### Overview: 
+This iteration focused on enhancing configuration management, data persistence, and factory reset functionalities.
+
+### Key Accomplishments:
+- Developed data converter for STAC data.
+- Added endpoints for filtered datasets.
+- Enhanced configuration management, data persistence, and factory reset functionalities.
+- Fixed loading bar and data display issues.
+
+### Challenges:
+- Configuration management and data persistence were critical but challenging to implement effectively.
+- Ensuring data consistency across different system components.
+
+### Next Steps:
+- Continue refining the backend and frontend components.
+- Collect feedback on the enhancements and plan for further improvements.
+
+---
+
+## Iteration 10 Summary (Due Feb 23th)
+### Overview: The iteration aimed at improving the user interface and adding new backend functionalities.
+
+### Key Accomplishments:
+- Added endpoints for filtered datasets.
+- Implemented fixes for notification prompts and metadata container issues.
+- Enhanced data persistence and added mock STAC item data.
+
+### Challenges:
+- Ensuring seamless integration of new UI components with the backend.
+- Addressing bugs and ensuring stability.
+
+### Next Steps:
+- Focus on user feedback for further UI improvements.
+- Plan for additional backend functionalities.
+
+---
+
+## Iteration 11 Summary (Due Mar 8th)
+### Overview: This iteration focused on refining offline functionality and improving deployment stability.
+
+### Key Accomplishments:
+- Introduced offline functionality and added Tile Server as an offline map provider.
+- Implemented a toggle for filtering datasets by region.
+- Performed maintenance for the build pipeline and resolved port conflicts for the database.
+- Added code coverage and enabled user deselection of datasets.
+- Implemented full lazy loading for collections.
+
+### Challenges:
+- Ensuring offline functionality works seamlessly with the existing system.
+- Addressing deployment stability issues.
+
+### Next Steps:
+- Continue enhancing offline functionality.
+- Collect feedback on the new features and plan for further refinements.
