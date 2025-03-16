@@ -194,7 +194,8 @@ This iteration focused on enhancing configuration management, data persistence, 
 ---
 
 ## Iteration 10 Summary (Due Feb 23th)
-### Overview: The iteration aimed at improving the user interface and adding new backend functionalities.
+### Overview: 
+The iteration aimed at improving the user interface and adding new backend functionalities.
 
 ### Key Accomplishments:
 - Added endpoints for filtered datasets.
@@ -212,7 +213,8 @@ This iteration focused on enhancing configuration management, data persistence, 
 ---
 
 ## Iteration 11 Summary (Due Mar 8th)
-### Overview: This iteration focused on refining offline functionality and improving deployment stability.
+### Overview: 
+This iteration focused on refining offline functionality and improving deployment stability.
 
 ### Key Accomplishments:
 - Introduced offline functionality and added Tile Server as an offline map provider.
