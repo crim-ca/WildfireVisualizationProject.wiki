@@ -24,7 +24,8 @@
 - [Meeting #22: March 2nd - 10:00 AM](#meeting-22-march-2nd---1000-am)
 - [Meeting #23: March 3rd - 8:15 PM - Rigby Meeting](#meeting-23-march-3rd---815-pm---rigby-meeting)
 - [Meeting #24: March 3rd - 8:35 PM - Team Meeting](#meeting-24-march-3rd---835-pm---team-meeting)
-
+- [Meeting #25: March 9th - 10:30 AM - Team Meeting](#meeting-25-march-9th---1030-am---team-meeting)
+- [Meeting #26: March 16th - 10:30 AM - Team Meeting](#meeting-26-march-16th---1030-am---team-meeting)
 
 ---
 
@@ -1396,3 +1397,41 @@ Justin has been working on setting up the unit tests for springboot.
 	- Probably fetch in multiple shots
 - When we look on stac browser for instance, we can see 30 items, but we effectively pull 10
 - Create an improvement for date filter
+
+---
+
+# Meeting #26: March 16th - 10:30 AM - Team Meeting
+
+### Attendance:
+- Eden
+- Gabriel
+- Sam
+- Louis
+- Justin
+- Liam
+- Ali
+
+**Note Taker:** Louis
+### Roundtable Updates:
+- **Sam**: Had to implement the assets (backend). Was much more complicated than anticipated. Each individual asset is approx. 20-30 MBs. Had to be weary on impact of performance and overall functionality. Dynamically creating layers in geoserver to point to the individual asset layers. Been system testing the application.
+- **Eden**: Worked on the ui bug for the timeline blocking the datasets. Looking into caching the data to increase performance. Also picked up a task for adding more comments to the codebase.
+- **Gabriel**: Implemented the global exception handling during the week. Looking into having a generator for the DTOs as opposed to hardcoding them.
+- **Louis**: Assisted with implementing the assets. Started working on individual config and storage settings, decoupling components and improving overall codebase quality.
+- **Justin**: Worked on the bug for the toast error. Picked up the task on looking for alternatives with regard to the offline map.
+- **Liam**: Finalized working on the poster with Kade. This week will go to plotter to print out the physical poster. He will work on implementing more end to end tests this week. Had a lot of problems with his environment throughout the past week.
+- **Ali**: Updated most of the wiki pages (9 pages) and fixed UI issues in the sidebar and metadata section. Started to work on ensuring all toast messages use i18n and remove hardcoded strings, and fix frontend sonarqube maintainability issues.
+- **Kade**: This week: Worked on poster, Requested the plotter for Thursday (printing will be done on Thursday) Next week: Will be working on max/min wildfire suggested feature.
+- **Yasmine**: Worked on adding the loaded tag to the dataset that has its items loaded onto the map. Created the UI mockups for the implementation of assets on the timeline. Assisted with the implementation for the assets. Worked on implementing a solution for the bug on the loaded tag remaining on the datasets lists after a factory reset.
+- **Phil**: Assisted with the implementation of the assets, serving as the geoexpert for loading the asset layers onto the map. Also contributed to the overall logic of the implementation of the assets both in the frontend and backend services. Looked in how to make http requests to dynamically create geoserver layers.
+### Action Items:
+- Ensure Xavier and Sam's latest implementation for the assets works correctly for the meeting with Rigby Tuesday and meeting with Thilbault Wednesday.
+- Prepare what to say for both meetings
+- Work on pressing bugs.
+- Improve the quality of the codebase. Some ways of doing things are deprecated, so we should refactor it.
+- Finalize poster for printing Thursday.
+- Prepare rollout and handoff of the application to the CRIM
+- Inquire with Thilbault regarding the in-person presentation at the CRIM offices
+
+### Concerns:
+- Look into more e2e tests
+- Maybe rework the implementation of the icons for the assets, given that we don't know which assets CRIM will be adding in the future
