@@ -27,11 +27,11 @@ Below is a list of tasks to help guide your exploration of the platform. You may
 - Observe the metadata display upon loading.
 
 ### Task 2: Use Filtering Tools
-- Use the filters to adjust dataset view:
+- Use the buttons/toggle to adjust available dataset view:
   - Name
-  - Date Range
+  - Date
+  - Reset
   - Region Toggle
-- Try the Reset and Factory Reset buttons.
 
 ### Task 3: Playback Timeline and Speed
 - Use the timeline bar.
@@ -44,7 +44,7 @@ Below is a list of tasks to help guide your exploration of the platform. You may
 
 ### Task 5: Explore Settings Panel
 - Open the Settings Panel.
-- Modify a setting and observe the application's response.
+- Verify you can copy the endpoint URL.
 
 ### Task 6: Language Switcher
 - Switch between English and French using the language toggle.
@@ -53,6 +53,13 @@ Below is a list of tasks to help guide your exploration of the platform. You may
 ### Task 7: Explore View Options
 - Toggle between different map layers or view modes.
 - Confirm all views render properly and are interactive.
+
+### Task 8: Reset Buttons
+- Click the Reset Button
+  - Click on "Reset"
+    - Redo Task #1
+  - Click on "Factory Reset"
+    - Redo Task 1
 
 ## Submitting Your Feedback
 
