@@ -1435,3 +1435,23 @@ Justin has been working on setting up the unit tests for springboot.
 ### Concerns:
 - Look into more e2e tests
 - Maybe rework the implementation of the icons for the assets, given that we don't know which assets CRIM will be adding in the future
+
+
+# Meeting #27: March 21st - 8:30 AM - Stakeholder Meeting
+
+### Attendance:
+- Gabriel
+- Sam
+- Louis
+- Justin
+- Ali
+- Yasmine
+
+- Focus more on the behaviour for the assets for the next two weeks.
+- Feedback should be backlog for us.
+- Endpoint was modified, asked the developer to reupload the dataset
+- CRIM presentation: Technical audience, CEO, director of R&D. questions on implementation, design choice, architecture, UI
+- For the assets, each layer should be modifiable by the user. They should also be able to move layers on top of each other
+- Question: what are the assets describing about the data? R: Right now it's random, but it's just a value for each noise node.
+- They didn't have time to come up with the pipeline for the data, but the end goal is to have every information related to soil temperature, wind, etc.
+- Keep following the standards for the geometry display
