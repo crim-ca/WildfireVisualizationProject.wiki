@@ -26,6 +26,7 @@
 - [Meeting #24: March 3rd - 8:35 PM - Team Meeting](#meeting-24-march-3rd---835-pm---team-meeting)
 - [Meeting #25: March 9th - 10:30 AM - Team Meeting](#meeting-25-march-9th---1030-am---team-meeting)
 - [Meeting #26: March 16th - 10:30 AM - Team Meeting](#meeting-26-march-16th---1030-am---team-meeting)
+- [Meeting #27: March 21st - 8:30 AM - Team Meeting](#meeting-27-march-21st---1030-am---stakeholder-meeting)
 
 ---
 
