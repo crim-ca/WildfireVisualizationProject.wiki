@@ -27,7 +27,7 @@
 - [Meeting #25: March 9th - 10:30 AM - Team Meeting](#meeting-25-march-9th---1030-am---team-meeting)
 - [Meeting #26: March 16th - 10:30 AM - Team Meeting](#meeting-26-march-16th---1030-am---team-meeting)
 - [Meeting #27: March 21st - 8:30 AM - Team Meeting](#meeting-27-march-21st---830-am---stakeholder-meeting)
-
+- [Meeting #28: March 23rd - 10:30 AM - Team Meeting](#meeting-28-march-23rd---1030-am---team-meeting)
 ---
 
 # Meeting #1: September 29th. - 10:00 AM
@@ -1459,3 +1459,40 @@ Justin has been working on setting up the unit tests for springboot.
 - Question: what are the assets describing about the data? R: Right now it's random, but it's just a value for each noise node.
 - They didn't have time to come up with the pipeline for the data, but the end goal is to have every information related to soil temperature, wind, etc.
 - Keep following the standards for the geometry display
+
+# Meeting #28: March 23rd - 10:30 AM - Team Meeting
+
+### Attendance:
+- Sam
+- Louis
+- Yasmine
+- Ali
+- Phil
+- Gab
+- Liam
+- Justin
+- Eden
+- Xavier
+
+**Note Taker:** Phil
+
+### Roundtable Updates:
+- **Sam**: Worked on the initial implementation of the asset loading feature but then had to change it due to stakeholder feedback. The new backend implementation is now complete. Documented issues to show substantial engineering and design.
+- **Louis**: Frontend for the new assets menu. Worked with Sam on documentation.
+- **Yasmine**: Gathering user feedback, fixing the backend maintainability issues, and documenting past issues.
+- **Ali**: Fixed the bug ensuring all toast messages use i18n. Started work on translating the metadata description.
+- **Phil**: Fixed a bug related to disaplying the map attribution. Worked on documentation for the offline feature.
+- **Gab**: Worked on a feature to focus on the area of interest when selecting a dataset (stakeholder feedback). Continued to document the backend.
+- **Liam**: Assisted Kade and Eden with the poster. Used Figma to design the poster since the original one had slightly blurry images after scaling it up. Booked a time to print the new version. Updated E2E tests and fixed some configuration issues.
+- **Justin**: Researched the new offline map.
+- **Eden**: Worked on the poster with Liam and Kade. Fixed a bug for the views component. Researching her ML tasks following her meeting with the professor.
+- **Kade**: Worked with Eden and Liam on the poster.
+
+### Action Items:
+- The priority is as follows: 
+  1. documentation for all issues in release 3 (following the template)
+  2. bug fixes
+  3. feedback from Thibault
+  4. suggested features
+- Find a time to meet with CRIM for our demo
+- Work on the capstone demo (April 3rd)
