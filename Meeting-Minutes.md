@@ -28,6 +28,7 @@
 - [Meeting #26: March 16th - 10:30 AM - Team Meeting](#meeting-26-march-16th---1030-am---team-meeting)
 - [Meeting #27: March 21st - 8:30 AM - Team Meeting](#meeting-27-march-21st---830-am---stakeholder-meeting)
 - [Meeting #28: March 23rd - 10:30 AM - Team Meeting](#meeting-28-march-23rd---1030-am---team-meeting)
+- [Meeting #29: March 30th - 10:30 AM - Team Meeting](#meeting-29-march-30th---1030-pm---team-meeting)
 ---
 
 # Meeting #1: September 29th. - 10:00 AM
@@ -1496,3 +1497,35 @@ Justin has been working on setting up the unit tests for springboot.
   4. suggested features
 - Find a time to meet with CRIM for our demo
 - Work on the capstone demo (April 3rd)
+
+---
+# Meeting #29: March 30th - 10:30 PM - Team Meeting
+
+### Attendance:
+- Eden
+- Gabriel
+- Yasmine
+- Louis
+- Justin
+- Liam
+- Ali
+- Phil
+
+**Note Taker:** Gabriel
+### Roundtable Updates:
+- **Eden**: Working on the ML model, and on the React query feedback feature. Add comments to the application.
+- **Gabriel**: Worked on fixing two bugs, just missing doc for the latter.
+- **Yasmine**: Worked on the user feedback, just need to work on the user guide.
+- **Louis**: Worked on user feedback that Yasmine gathered. General project planning/action points
+- **Justin**: Was working on the offline map this week. Pretty much two options left because it wasn't working: Either keep existing one and change zoom level or could keep trying the maps and have someone else test them.
+- **Liam**: Worked mainly on fixing e2e tests, and there were tons of conflict issues on the config. 
+- **Ali**: Worked on translation. When people add code, they don't consider translation part. Works on the SonarQube maintainability but is wondering if it should be pushed to the end.
+- **Phil**: Dynamic assets management. Also added unnecessary files to .gitignore
+### Action Items:
+- CRIM is satisfied of what we did. Everything on top is just addition.
+- Should document more the handoff to CRIM
+- Code freeze is at the end of the day
+- 
+
+### Concerns:
+- Even if we limit the zoom, it might injure some uses of the app, because scientist might still want a bigger datapoint
