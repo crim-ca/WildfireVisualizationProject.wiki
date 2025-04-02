@@ -17,21 +17,18 @@ Oliel, Eden - ID: 40211989<br>
 
 
 ## Project Description 
-Our proposed project is a Wildfire Visualization Platform aimed at supporting Incident Management Teams (IMTs) in wildfire management and response. The platform is developed in direct response to the 2023 Call for Proposals (CFP) from the Canadian Safety and Security Program (CSSP), with CRIM (Computer Research Institute of Montreal) acting as our external stakeholder, providing technical support and resources. The platform will provide real-time, data-driven insights by consolidating data from multiple sources into a user-friendly interface, enabling faster, informed decision-making. By integrating data from satellite imagery, radar, weather, and topographical maps, the platform will deliver a comprehensive view of wildfire conditions, addressing the specific needs outlined in the CSSP's CFP.
+Our project is a Wildfire Visualization Platform designed to support data scientists at the Computer Research Institute of Montreal (CRIM) in the study and analysis of wildfire events. The platform consolidates data from multiple sources—including satellite imagery, radar, weather, and topographical maps—into a user-friendly interface that enables in-depth, data-driven exploration of wildfire dynamics. By focusing on retrospective analysis, the platform enables CRIM researchers to explore the progression and impact of past wildfires, identify patterns, and support advanced research into wildfire behaviour and contributing factors.
 ## Key Features:
-1. **Predictive Modeling:** Utilizes algorithms to forecast fire behavior based on weather, terrain, and vegetation, helping commanders anticipate fire spread.
-2. **Historical Replay Mode:** Enables analysis of past wildfire events through reconstructed data, useful for both strategy review and training purposes.
-3. **Wildfire Synthetic Environment (W-SE):** A virtual environment for commanders to simulate wildfire scenarios, improving training and operational preparedness.
-4. **Open Architecture for Interoperability:** Ensures compatibility with existing systems used by wildfire agencies, promoting cross-jurisdiction collaboration.
-5. **User-Friendly Interface:** Intuitive design with visual tools like heatmaps and geospatial mapping to allow quick access to critical information.<br><br>
-The platform will be primarily used by IMT commanders to streamline decision-making during wildfire incidents. By integrating multiple data sources into one platform, it will enable faster response times and improve coordination. The platform will also benefit emergency coordinators, geospatial analysts, and field teams, ensuring all stakeholders have access to the same real-time data. Additionally, the Wildfire Synthetic Environment will enhance training, allowing for realistic simulations without real-world risks, ultimately improving preparedness and response capabilities across multiple agencies.
-
+1. **Historical Replay Mode:** Enables analysis of past wildfire events through reconstructed data, useful for identifying trends and understanding fire progression.
+2. **Wildfire Synthetic Environment (W-SE):** A virtual environment for simulating wildfire scenarios, supporting experimentation and development of new analytical techniques.
+3. **Open Architecture for Interoperability:** Designed for extensibility and integration with additional data sources, tools, and research systems.
+4. **User-Friendly Interface:** Intuitive design with visual tools like heatmaps and geospatial mapping for efficient exploration and analysis of complex wildfire data.<br><br>
+The platform will be primarily used by CRIM data scientists to study and analyze past wildfire events. By integrating multiple data sources into a single interface, it enables detailed exploration of fire behavior, contributing to wildfire modeling and research. The Historical Replay Mode and Wildfire Synthetic Environment support scenario analysis and experimentation, helping researchers uncover patterns and evaluate the effectiveness of predictive models. The platform’s extensible design also allows CRIM’s development team to continue enhancing its features to support evolving research needs.
 
 
 ## Novelty, innovation, and disruption
 
-* The platform's predictive models and simulations go beyond current wildfire management tools by offering incident commanders automated recommendations for resource allocation and strategic decision-making.
-* The inclusion of a "Wildfire Synthetic Environment" (W-SE) enables realistic training scenarios and "war games," a feature typically used in defense sectors, disrupting traditional wildfire management training practices.
+The platform’s predictive models and simulations go beyond traditional wildfire research tools by enabling CRIM’s data scientists to analyze complex fire behavior and test hypotheses at scale. The inclusion of a Wildfire Synthetic Environment (W-SE) allows for the creation of realistic, data-driven scenarios—enabling experimentation, validation of models, and exploratory research. This approach brings simulation and analysis techniques commonly used in the defense sector into the wildfire research domain, introducing new possibilities for innovation and disruption.
 
 
 
@@ -40,7 +37,7 @@ The platform will be primarily used by IMT commanders to streamline decision-mak
 * **Interoperability Issues:** Ensuring our platform integrates with existing systems across jurisdictions can be complex. To mitigate this, we will follow open standards and develop flexible APIs.
 * **Browser Compatibility:** Since this platform must be used by diverse teams across various jurisdictions, compatibility with different browsers is essential. To mitigate this, we will perform thorough cross-browser testing and ensure the platform is optimized for widely-used browsers (e.g., Chrome, Firefox, Edge, Safari) to guarantee accessibility and performance consistency.
 * **Big Data Handling:** The platform will be required to process and manage vast amounts of data from diverse sources (e.g., satellite imagery, weather data, radar). This introduces risks related to latency, data storage, and processing power. We plan to mitigate this by using cloud-based solutions for scalable data storage and processing, as well as optimized algorithms to ensure real-time data processing.
-* **User Adoption:** IMT commanders may resist transitioning to a new system. To address this, the platform will offer an intuitive user interface, in-depth training modules, and strong support for legacy system compatibility.
+* **User Adoption:** CRIM’s data scientists will benefit from an intuitive interface, clear documentation, and onboarding materials. The platform is designed for easy extension, allowing CRIM’s developers to enhance it after project handoff.
 
 
 ## Competition 
@@ -74,17 +71,9 @@ Technosylva’s Wildfire Analyst™ predicts fire spread and offers risk assessm
 
 [The Computer Research Institute of Montreal (CRIM)](https://www.crim.ca/en/)
 
-CRIM is a nonprofit organization specializing in advanced research and development of information technology. Their expertise lies in applying innovative technological solutions to public sector challenges, including disaster management. CRIM is committed to providing the technical support and resources needed to develop our platform.
+The Computer Research Institute of Montreal (CRIM) is a nonprofit organization that specializes in applied research and the development of cutting-edge information technologies. With a strong track record of collaborating on innovative projects in the public interest, CRIM brings deep expertise in data processing, geospatial analysis, and disaster-related research. Their team of data scientists will use the Wildfire Visualization Platform to conduct in-depth analyses of past wildfire events, enabling new insights into wildfire behavior, patterns, and risk factors.
 
-**Customer :**
-
-[The Canadian Safety and Security Program (CSSP)](https://science.gc.ca/site/science/en/canadian-safety-and-security-program)
-
-The CSSP is a federally-funded program which supports governmental bodies across Canada by supplying funding for innovative science and technology projects which aim to improve the safety and security of Canadians. One of the key aspects targeted by the CSSP is the “ability to anticipate, prevent, mitigate, prepare for, respond to, and recover from natural disasters” (“Canadian Safety and Security Program”). 
-
-**Customer Interest :**
-
-The CSSP recently launched a number of new science and technology initiatives that aim to advance public safety and security and one of the domains targeted is “Wildfire intelligence”. Their desire is to have an open-source platform which can take data from a variety of sources, process it, and present this information to IMT commanders so that they could make informed decisions on how to deal with wildfires. This system would need to be usable by all wildfire agencies across Canada and it must strive to operate with existing systems. 
+CRIM is also providing the technical support and infrastructure needed to develop the platform, and their development team plans to continue building on and improving the application after it is handed off at the conclusion of the project. This ensures the long-term sustainability and adaptability of the platform for future research needs.
 
 
 
