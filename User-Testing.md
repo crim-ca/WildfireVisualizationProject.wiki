@@ -6,7 +6,7 @@ Welcome to the User Testing Page for the Wildfire Visualization Platform. This p
 
 Before beginning the test, please make sure you have read and signed the required consent form provided by Concordia University.
 
-[Download Consent Form (PDF)](https://github.com/user-attachments/files/19379602/Consent_Form.pdf)
+[Download Consent Form (PDF)](https://github.com/user-attachments/files/19618944/Consent_Form.pdf)
 
 *If you are viewing this offline, please contact a team member to access the consent form before testing.*
 
