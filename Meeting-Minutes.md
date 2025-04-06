@@ -29,6 +29,7 @@
 - [Meeting #27: March 21st - 8:30 AM - Team Meeting](#meeting-27-march-21st---830-am---stakeholder-meeting)
 - [Meeting #28: March 23rd - 10:30 AM - Team Meeting](#meeting-28-march-23rd---1030-am---team-meeting)
 - [Meeting #29: March 30th - 10:30 AM - Team Meeting](#meeting-29-march-30th---1030-pm---team-meeting)
+- [Meeting #30: April 6th - 10:30 AM - Team Meeting](#meeting-30-april-6th---1030-pm---team-meeting)
 ---
 
 # Meeting #1: September 29th. - 10:00 AM
@@ -1438,6 +1439,7 @@ Justin has been working on setting up the unit tests for springboot.
 - Look into more e2e tests
 - Maybe rework the implementation of the icons for the assets, given that we don't know which assets CRIM will be adding in the future
 
+---
 
 # Meeting #27: March 21st - 8:30 AM - Stakeholder Meeting
 
@@ -1460,6 +1462,8 @@ Justin has been working on setting up the unit tests for springboot.
 - Question: what are the assets describing about the data? R: Right now it's random, but it's just a value for each noise node.
 - They didn't have time to come up with the pipeline for the data, but the end goal is to have every information related to soil temperature, wind, etc.
 - Keep following the standards for the geometry display
+
+---
 
 # Meeting #28: March 23rd - 10:30 AM - Team Meeting
 
@@ -1499,6 +1503,7 @@ Justin has been working on setting up the unit tests for springboot.
 - Work on the capstone demo (April 3rd)
 
 ---
+
 # Meeting #29: March 30th - 10:30 PM - Team Meeting
 
 ### Attendance:
@@ -1525,7 +1530,47 @@ Justin has been working on setting up the unit tests for springboot.
 - CRIM is satisfied of what we did. Everything on top is just addition.
 - Should document more the handoff to CRIM
 - Code freeze is at the end of the day
-- 
 
 ### Concerns:
 - Even if we limit the zoom, it might injure some uses of the app, because scientist might still want a bigger datapoint
+
+---
+
+# Meeting #30: April 6th - 10:30 PM - Team Meeting
+
+### Attendance:
+- Gab
+- Yasmine
+- Louis
+- Justin
+- Liam
+- Ali
+- Phil
+- Sam
+
+**Note Taker:** Phil
+
+### Meeting notes:
+- Spoke about the remaining work
+   - CRIM Presentation (April 9th)
+   - Release 3 presentation (April 10th)
+   - Documentation (April 10th)
+- CRIM presentation 
+   - 1 hour long (30 minute presentation + Q/A) 
+   - Demo video to go over major features
+   - Slides to explain key points
+      - Readme
+   - Can link PRs in the presentation for added context
+   - Things to share:
+      - What they should know when taking over the project
+      - Issues we encountered and how to fix them
+      - Debugging steps if they encounter problems
+      - How to modify the maps and styling
+- Release 3 presentation
+   - 20 minutes long
+   - Soft deadline of Tuesday night to give Liam time to edit the video (hard deadline of Wednesday night)
+   - Demo video to go over major features
+      - Show frontend and backend
+- Documentation
+   - This is everyone’s responsibility
+   - Those who do not have slides assigned to them should be working on this
