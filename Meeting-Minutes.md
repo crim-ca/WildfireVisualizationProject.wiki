@@ -1558,8 +1558,7 @@ Justin has been working on setting up the unit tests for springboot.
 - CRIM presentation 
    - 1 hour long (30 minute presentation + Q/A) 
    - Demo video to go over major features
-   - Slides to explain key points
-      - Readme
+   - Slides to explain key points (assignment breakdown in slide notes)
    - Can link PRs in the presentation for added context
    - Things to share:
       - What they should know when taking over the project
@@ -1568,6 +1567,7 @@ Justin has been working on setting up the unit tests for springboot.
       - How to modify the maps and styling
 - Release 3 presentation
    - 20 minutes long
+   - Release 3 slides (assignment breakdown in slide notes)
    - Soft deadline of Tuesday night to give Liam time to edit the video (hard deadline of Wednesday night)
    - Demo video to go over major features
       - Show frontend and backend
