@@ -1556,7 +1556,7 @@ Justin has been working on setting up the unit tests for springboot.
    - Release 3 presentation (April 10th)
    - Documentation (April 10th)
 - CRIM presentation 
-   - 1 hour long (30 minute presentation + Q/A) 
+   - 1 hour long (30 minute presentation + Q&A) 
    - Demo video to go over major features
    - Slides to explain key points (assignment breakdown in slide notes)
    - Can link PRs in the presentation for added context
